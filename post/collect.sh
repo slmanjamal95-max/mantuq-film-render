@@ -56,7 +56,7 @@ import json, re
 s = open('ln.json').read(); j = json.loads(s[s.index('{'):s.rindex('}') + 1])
 print('measured_I=%s:measured_TP=%s:measured_LRA=%s:measured_thresh=%s:offset=%s' % (j['input_i'], j['input_tp'], j['input_lra'], j['input_thresh'], j['target_offset']))
 EOF
-ffmpeg -loglevel error -y -i raw.wav -af "atrim=0:58.24,afade=t=in:d=0.4,afade=t=out:st=56.6:d=1.6,loudnorm=I=-16:TP=-1.5:LRA=11:linear=true:$(cat lnargs.txt),alimiter=limit=0.84:level=false,aresample=48000" -ar 48000 score.wav
+ffmpeg -loglevel error -y -i raw.wav -af "atrim=0:58.24,afade=t=in:d=0.4,afade=t=out:st=56.6:d=1.6,loudnorm=I=-16:TP=-1.5:LRA=11:linear=true:$(cat lnargs.txt),alimiter=limit=0.79:level=false,aresample=48000" -ar 48000 score.wav
 OUT="$RES/Mantuq video intelligence v3 B 16x9.mp4"
 python3 post/compose.py "$DL" "$TEX" score.wav "$OUT" | tail -3
 {

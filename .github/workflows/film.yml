@@ -9,6 +9,7 @@ concurrency:
   cancel-in-progress: true
 permissions:
   contents: write
+  actions: read
 jobs:
   prep:
     runs-on: ubuntu-latest
@@ -16,12 +17,14 @@ jobs:
     outputs:
       matrix: ${{ steps.m.outputs.matrix }}
       mode: ${{ steps.m.outputs.mode }}
+      reuse: ${{ steps.m.outputs.reuse }}
     steps:
       - uses: actions/checkout@v4
       - id: m
         run: |
           echo "mode=$(cut -d' ' -f1 film/MODE | tr -d '\r')" >> $GITHUB_OUTPUT
           echo "matrix=$(python3 tools/plan.py)" >> $GITHUB_OUTPUT
+          echo "reuse=$(grep -o 'reuse=[0-9]*' film/MODE | cut -d= -f2)" >> $GITHUB_OUTPUT
           python3 tools/plan.py
       - uses: actions/cache@v4
         with: {path: bl, key: blender-4.2.3-linux-x64}
@@ -116,6 +119,10 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+      - name: fix round, earlier segments of the beats not re-rendered
+        if: needs.prep.outputs.reuse != ''
+        uses: actions/download-artifact@v4
+        with: {path: dl, pattern: 'r-*', merge-multiple: true, run-id: '${{ needs.prep.outputs.reuse }}', github-token: '${{ github.token }}'}
       - uses: actions/download-artifact@v4
         with: {path: dl, pattern: 'r-*', merge-multiple: true}
       - uses: actions/download-artifact@v4

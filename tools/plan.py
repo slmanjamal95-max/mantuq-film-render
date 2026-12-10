@@ -3,7 +3,7 @@
 import json, sys
 CUT = [0.0, 3.6, 6.0, 9.6, 13.8, 18.0, 22.2, 27.0, 31.8, 35.4, 38.4, 41.4, 46.8, 49.51]
 FR = [int(round(t * 25)) for t in CUT]
-words = open('film/MODE').read().split()
+words = [w for w in open('film/MODE').read().split() if not w.startswith('reuse=')]
 mode = words[0]; N = int(words[1]) if len(words) > 1 and words[1].isdigit() else 28
 only = [int(x) for x in words[2].split(',')] if len(words) > 2 else list(range(13))
 inc = []

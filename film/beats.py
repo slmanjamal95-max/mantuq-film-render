@@ -541,10 +541,11 @@ def b12():
     core.NOLINE.append(line)
     def anim(f):
         t = (f - FR[12]) / 25.0
-        press = ease((t - 1.8) / 0.5)
+        fade = ease((t - 1.8) / 0.18)              # every label is gone before any row moves
+        press = ease((t - 1.98) / 0.36)
         for i, (bx, tp, z) in enumerate(slabs):
             k = eout((t - 0.15 * i) / 0.25)
-            setval('YS%d' % i, k * max(0.0, 1 - press * 1.35))
+            setval('YS%d' % i, k * (1 - fade))
             zz = z * (1 - press) + 0.05 * press
             bx.location.z = zz; tp.location.z = zz
             bx.location.x = tp.location.x = -0.75 - 0.5 * (1 - k)
