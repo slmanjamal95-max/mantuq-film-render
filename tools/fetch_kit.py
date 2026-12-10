@@ -10,16 +10,18 @@ cj = http.cookiejar.CookieJar()
 op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
 op.addheaders = [('User-Agent', 'Mozilla/5.0 (X11; Linux x86_64) render-runner'), ('Referer', PAGE)]
 
-def get(url, data=None):
+def get(url, data=None, xhr=False):
     body = urllib.parse.urlencode(data).encode() if data is not None else None
-    with op.open(url, body, timeout=120) as r:
+    req = urllib.request.Request(url, body)
+    if xhr: req.add_header('X-Requested-With', 'XMLHttpRequest')
+    with op.open(req, timeout=120) as r:
         return r.read()
 
 html = get(PAGE).decode('utf-8', 'ignore')
 csrf = re.search(r'name="csrf_token" value="([^"]+)"', html).group(1)
 lic = re.findall(r'Asset license</td><td><a[^>]*>([^<]+)<', html)
 print('page licence field:', lic)
-j = json.loads(get(PAGE + '/download_url', {'csrf_token': csrf}))
+j = json.loads(get(PAGE + '/download_url', {'csrf_token': csrf}, xhr=True))
 dl = j['url']
 print('download page reached')
 dhtml = get(dl).decode('utf-8', 'ignore')
@@ -34,7 +36,12 @@ if not std:
 uid, name = std[0]
 csrf2 = re.search(r'name="csrf_token" value="([^"]+)"', dhtml)
 tok = csrf2.group(1) if csrf2 else csrf
-j = json.loads(get(PAGE + '/file/%s?source=game_download&key=%s' % (uid, key), {'csrf_token': tok}))
+raw = get(PAGE + '/file/%s?source=game_download&key=%s' % (uid, key), {'csrf_token': tok}, xhr=True)
+j = json.loads(raw)
+if 'url' not in j:
+    print('file endpoint answered keys', list(j.keys()), str(j)[:300])
+    raw = get(PAGE + '/file/%s?source=game_download&key=%s&after_download_lightbox=true' % (uid, key), {'csrf_token': csrf}, xhr=True)
+    j = json.loads(raw); print('second try keys', list(j.keys()), str(j)[:300])
 url = j['url']
 dest = os.path.join(out, 'kit.zip')
 with op.open(url, timeout=600) as r, open(dest, 'wb') as f:
