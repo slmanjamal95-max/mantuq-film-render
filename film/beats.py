@@ -238,7 +238,7 @@ def b1():
         rib.data.bevel_factor_end = ease((t - 0.4) / 1.6)
         strip.location.x = -0.25 * ease(t / 2.4)
     def camf(f):
-        t = (f - FR[1]) / 25.0; k = eout(t / 1.0)
+        t = (f - FR[1]) / 25.0; k = ease((t - 0.2) / 1.1)   # hold the picture a moment, then pull back (no one-frame flash)
         x0 = (0 - 2.5) * (W + gap)
         p0 = Vector((x0, -1.05, 0.55)); p1 = Vector((-0.6, -9.0, 0.45))
         look_cam(cam, tg, p0.lerp(p1, k), Vector((x0, 0, 0.55)).lerp(Vector((-0.6, 0, 0.25)), k))

@@ -6,7 +6,7 @@ MODE=$1; DL=$2; TEX=$3; TH=$4; RES=$5
 mkdir -p "$RES"
 cat "$DL"/time-*.txt > "$RES/timings.txt" 2>/dev/null || true
 cat "$DL"/covered-*.csv 2>/dev/null | sort -n > "$RES/covered.csv" || true
-cp "$DL"/mA*.png "$RES/" 2>/dev/null || true
+
 python3 - "$RES/covered.csv" > "$RES/covered_summary.txt" <<'EOF'
 import sys
 rows = [[int(x) for x in l.split(',')] for l in open(sys.argv[1]).read().split()]
