@@ -62,6 +62,8 @@ class Char:
             th_r=bone(self.arm, 'thigh_r'), ca_r=bone(self.arm, 'calf_r'), ft_r=bone(self.arm, 'foot_r'))
         self.fingers = {s: [pb for pb in self.arm.pose.bones if pb.name.lower().endswith('_' + s) and any(k in pb.name.lower() for k in ('thumb', 'index', 'middle', 'ring', 'pinky'))] for s in ('l', 'r')}
         self.rest = {pb.name: pb.matrix.copy() for pb in self.arm.pose.bones}
+        bpy.context.view_layer.update()
+        hc, fwd, up, ec = self.head_frame(); fwd.z = 0; self.F0 = fwd.normalized()
         self._dress()
         self._add_hair()
         if cfg.get('scarf'): self._scarf()
@@ -87,10 +89,10 @@ class Char:
             r = max(set(regs), key=regs.count)
             p.material_index = slots[r]
         # loosen the clothes and smooth away the anatomy under them
+        cloth = [i for i, r in enumerate(vreg) if r in ('top', 'legs')]
+        torso = [i for i, r in enumerate(vreg) if r == 'top' and any(k in names.get(g.group, '').lower() for g in me.vertices[i].groups if g.weight > 0.3 for k in ('spine', 'pelvis', 'clavicle'))]
         vg = self.body.vertex_groups.new(name='cloth'); vg2 = self.body.vertex_groups.new(name='torso')
-        for i, r in enumerate(vreg):
-            if r in ('top', 'legs'): vg.add([i], 1.0, 'REPLACE')
-            if r == 'top' and any(k in names[g.group].lower() for g in me.vertices[i].groups if g.weight > 0.3 for k in ('spine', 'pelvis', 'clavicle')): vg2.add([i], 1.0, 'REPLACE')
+        vg.add(cloth, 1.0, 'REPLACE'); vg2.add(torso, 1.0, 'REPLACE')
         sm = self.body.modifiers.new('smooth', 'SMOOTH'); sm.factor = 0.9; sm.iterations = 18 if cfg['body'] == 'Female' else 10; sm.vertex_group = 'torso'
         dp = self.body.modifiers.new('loose', 'DISPLACE'); dp.strength = 0.018 if cfg['body'] == 'Female' else 0.010; dp.mid_level = 0; dp.vertex_group = 'cloth'
         # the armature modifier must run after: move ours to the top of the stack
@@ -127,7 +129,7 @@ class Char:
                 if cfg.get('scarf') and p == cfg['hair']: o.hide_render = True  # under the scarf
                 for md in o.modifiers:
                     if md.type == 'ARMATURE': md.object = self.arm
-                o.parent = self.arm
+                o.parent = self.arm; o.matrix_parent_inverse = Matrix.Identity(4)
                 self.meshes.append(o)
             if harm: bpy.data.objects.remove(harm)
         bpy.context.view_layer.update()
@@ -269,8 +271,9 @@ class Char:
         hc, fwd, up, ec = self.head_frame(); return fwd
 
     def basis(self):
-        f = Vector((math.sin(self.facing) * -1, -math.cos(self.facing), 0))  # kit faces -Y at facing 0
-        return f, Vector((0, 0, 1)), f.cross(Vector((0, 0, 1)))
+        """forward, up, and the character's own LEFT, in world space (from the eyes at rest)."""
+        f = self.F0; up = Vector((0, 0, 1))
+        return f, up, up.cross(f).normalized()
 
     def reach(self, side, wrist, pole_dir):
         """Two-bone solve: upper arm and forearm so the wrist sits at 'wrist' (world)."""
@@ -316,7 +319,7 @@ class Char:
         for s in ('l', 'r'):
             th, ca = self.B['th_' + s], self.B['ca_' + s]
             hip = self.head_pos(th); lt = (self.tail_pos(th) - hip).length
-            knee = hip + f * lt + Vector((0, 0, -0.02)) + (side * (0.05 if s == 'l' else -0.05))
+            knee = hip + f * lt + Vector((0, 0, -0.02)) + side * (0.05 if s == 'l' else -0.05)
             self.aim(th, knee)
             lc = (self.tail_pos(ca) - self.head_pos(ca)).length
             self.aim(ca, self.head_pos(ca) + Vector((0, 0, -lc)) + f * 0.05)
@@ -331,8 +334,26 @@ class Char:
         self.turn(nk, ax, ang * 0.4 * amount); self.turn(hb, ax, ang * 0.6 * amount)
 
     def lean(self, ang):
-        f, up, side = self.basis()
-        self.turn(self.B['sp2'], side, -ang * 0.5); self.turn(self.B['sp3'], side, -ang * 0.5)
+        f, up, side = self.basis()   # positive ang leans forward
+        self.turn(self.B['sp2'], side, ang * 0.5); self.turn(self.B['sp3'], side, ang * 0.5)
 
     def hide(self, flag=True):
         for o in self.meshes: o.hide_render = flag
+
+def clone(src, loc, facing, top=None):
+    """A cheap copy of a posed character (shares mesh and armature data, own pose and object), optional top colour."""
+    arm = src.arm.copy(); core.link(arm)
+    arm.location = loc; arm.rotation_euler = (0, 0, facing)
+    for pb in src.arm.pose.bones: arm.pose.bones[pb.name].matrix_basis = pb.matrix_basis.copy()
+    obs = [arm]
+    for o in src.meshes:
+        if o.hide_render: continue
+        c = o.copy(); core.link(c); c.parent = arm
+        if o.parent_type == 'BONE': c.parent_type = 'BONE'; c.parent_bone = o.parent_bone
+        for md in c.modifiers:
+            if md.type == 'ARMATURE': md.object = arm
+        if top and o is src.body:
+            i = 1  # slot order from _dress: skin, top, legs, shoe
+            c.material_slots[i].link = 'OBJECT'; c.material_slots[i].material = toon(top, top)
+        obs.append(c)
+    return obs
