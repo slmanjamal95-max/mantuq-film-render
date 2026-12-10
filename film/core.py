@@ -5,7 +5,7 @@ from mathutils import Vector, Matrix
 
 R = math.radians
 FPS = 25
-C = dict(TEX=None, MASK=False, LIGHT=Vector((0.55, -0.6, 0.75)).normalized(), SKINLIGHT=Vector((-0.6, -0.65, 0.45)).normalized())
+C = dict(TEX=None, THUMBS=None, MASK=False, DIM=1.0, LIGHT=Vector((0.55, -0.6, 0.75)).normalized(), SKINLIGHT=Vector((-0.6, -0.65, 0.45)).normalized())
 TEXT = []     # (object, material) of every text plane
 NOLINE = []   # objects kept out of the ink lines
 VALS = {}     # named value nodes, set per frame: VALS[name] = [node, ...]
@@ -50,7 +50,7 @@ def sock(socks, name, typ):
 # ---------------- toon (style B): flat emission ramp on the normal against a fixed light vector ----------------
 MATS = {}
 def toon(name, hexcol=None, image=None, light=None, step=0.45, lo=0.62, hi=1.1, rgb=None):
-    key = (name, hexcol, image, step, lo, tuple(light) if light else None)
+    key = (name, hexcol, image, step, lo, tuple(light) if light else None, C['DIM'], tuple(rgb) if rgb else None)
     if key in MATS: return MATS[key]
     m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; N = nt.nodes; L = nt.links
     for n in list(N): N.remove(n)
@@ -71,7 +71,8 @@ def toon(name, hexcol=None, image=None, light=None, step=0.45, lo=0.62, hi=1.1, 
         t = N.new('ShaderNodeTexImage'); t.image = image
         L.new(t.outputs['Color'], sock(mul.inputs, 'B', 'RGBA'))
     else:
-        sock(mul.inputs, 'B', 'RGBA').default_value = rgb or lin(hexcol or '#888888')
+        c = rgb or lin(hexcol or '#888888'); d = C['DIM']
+        sock(mul.inputs, 'B', 'RGBA').default_value = (c[0] * d, c[1] * d, c[2] * d, 1)
     em = N.new('ShaderNodeEmission'); out = N.new('ShaderNodeOutputMaterial')
     L.new(sock(mul.outputs, 'Result', 'RGBA'), em.inputs['Color']); L.new(em.outputs['Emission'], out.inputs['Surface'])
     MATS[key] = m
@@ -104,7 +105,7 @@ def tex_path(name):
     return os.path.join(C['TEX'], name + '.png')
 
 # ---------------- text planes ----------------
-def text_mat(name, texname, show=None, wipe=None, wipe_dir=1):
+def text_mat(name, texname, show=None, wipe=None, wipe_dir=1, axis='X'):
     """Emission of a text texture. 'show' (value node) multiplies alpha; 'wipe' reveals along u
     (wipe_dir 1: left to right, -1: right to left). In mask mode the colour and alpha switch to NAME_m.png."""
     m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; N = nt.nodes; L = nt.links
@@ -123,7 +124,7 @@ def text_mat(name, texname, show=None, wipe=None, wipe_dir=1):
     if wipe:
         tc = N.new('ShaderNodeTexCoord'); sx = N.new('ShaderNodeSeparateXYZ'); L.new(tc.outputs['UV'], sx.inputs[0])
         v = _valnode(N, wipe, 0.0)
-        u = sx.outputs['X']
+        u = sx.outputs[axis]
         if wipe_dir < 0:
             inv = N.new('ShaderNodeMath'); inv.operation = 'SUBTRACT'; inv.inputs[0].default_value = 1.0
             L.new(u, inv.inputs[1]); u = inv.outputs[0]
@@ -138,12 +139,12 @@ def text_mat(name, texname, show=None, wipe=None, wipe_dir=1):
     m.blend_method = 'BLEND' if hasattr(m, 'blend_method') else None
     return m
 
-def text_plane(name, texname, width, loc=(0, 0, 0), rot=(R(90), 0, 0), show=None, wipe=None, wipe_dir=1, parent=None):
+def text_plane(name, texname, width, loc=(0, 0, 0), rot=(R(90), 0, 0), show=None, wipe=None, wipe_dir=1, parent=None, axis='X'):
     img = image(tex_path(texname)); w, h = img.size
     bpy.ops.mesh.primitive_plane_add(size=1)
     ob = bpy.context.active_object; ob.name = name
     ob.scale = (width, width * h / w, 1); ob.location = loc; ob.rotation_euler = rot
-    m = text_mat(name, texname, show, wipe, wipe_dir); ob.data.materials.append(m)
+    m = text_mat(name, texname, show, wipe, wipe_dir, axis); ob.data.materials.append(m)
     if parent: ob.parent = parent
     TEXT.append(ob); NOLINE.append(ob)
     return ob

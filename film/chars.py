@@ -44,10 +44,9 @@ class Char:
     def __init__(self, key, loc=(0, 0, 0), facing=0.0, scale=1.0):
         self.key = key; cfg = CAST[key]; self.cfg = cfg
         objs = import_gltf(find('Superhero_%s_FullBody.gltf' % cfg['body']))
-        for o in objs:
-            if o.type == 'MESH' and o.name.startswith('Icosphere'):
-                bpy.data.objects.remove(o)
-        objs = [o for o in objs if o.name in bpy.data.objects]
+        drop = [o for o in objs if o.type == 'MESH' and o.name.startswith('Icosphere')]
+        objs = [o for o in objs if o not in drop]
+        for o in drop: bpy.data.objects.remove(o)
         self.arm = next(o for o in objs if o.type == 'ARMATURE'); self.arm.name = key
         self.meshes = [o for o in objs if o.type == 'MESH']
         self.body = max(self.meshes, key=lambda o: len(o.data.vertices))
