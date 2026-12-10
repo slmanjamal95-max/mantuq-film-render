@@ -311,7 +311,7 @@ def b5():
         br.scale = (s, s, s)
     def camf(f):
         t = (f - FR[5]) / 25.0; k = ease(t / 4.2)
-        look_cam(cam, tg, Vector((1.5, -4.6, 3.2)).lerp(Vector((0.2, -1.0, 2.7)), k), Vector((0.2, 6.0, 2.6)).lerp(Vector((-0.5, 6.0, 2.75)), k))
+        look_cam(cam, tg, Vector((1.5, -4.6, 3.95)).lerp(Vector((0.2, -1.0, 3.45)), k), Vector((0.2, 6.0, 2.6)).lerp(Vector((-0.5, 6.0, 2.6)), k))   # above every head: the r1 path clipped through the back rows
     return anim, camf, True
 
 def b6():
