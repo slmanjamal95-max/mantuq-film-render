@@ -1,0 +1,205 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Every on-screen text of the film, drawn in HTML so Chrome shapes the Arabic. One state per hash
+     (#NAME, or #NAME.L for the same state with letters hidden, used to build the letter mask).
+     Strings come from "on-screen strings v2.txt" (v2 final) and the approved end card. -->
+<style>
+@font-face{font-family:Plex;src:url(../fonts/IBMPlexSansArabic-Medium.ttf);font-weight:500}
+@font-face{font-family:Plex;src:url(../fonts/IBMPlexSansArabic-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Plex;src:url(../fonts/IBMPlexSansArabic-Bold.ttf);font-weight:700}
+@font-face{font-family:Sw;src:url(../fonts/Switzer-Regular.woff2);font-weight:400}
+@font-face{font-family:Sw;src:url(../fonts/Switzer-Medium.woff2);font-weight:500}
+@font-face{font-family:Sw;src:url(../fonts/Switzer-Semibold.woff2);font-weight:600}
+@font-face{font-family:Sw;src:url(../fonts/Switzer-Bold.woff2);font-weight:700}
+:root{--g:#354131;--gold:#B0925E;--goldt:#CBB895;--iv:#F3F0E7;--ink:#141B13;--mut:rgba(243,240,231,.66)}
+html,body{margin:0;overflow:hidden;background:transparent}
+body.L *{color:transparent!important;-webkit-text-fill-color:transparent!important;text-shadow:none!important;text-decoration-color:transparent!important}
+body.L .keep{color:inherit}
+section{display:none;position:absolute;left:0;top:0;box-sizing:border-box}
+section.on{display:block}
+.ar{direction:rtl;font-family:Plex,sans-serif}
+.en{font-family:Sw,sans-serif}
+.panel{background:rgba(20,27,19,.94);border:3px solid rgba(203,184,149,.55);border-radius:28px}
+.tag{font:600 30px Sw,sans-serif;letter-spacing:.14em;color:var(--goldt)}
+.chip{display:inline-block;font:600 34px Sw,sans-serif;color:var(--ink);background:var(--gold);border-radius:12px;padding:6px 18px;letter-spacing:.08em}
+.pill{display:inline-block;font:500 34px Sw,sans-serif;color:var(--iv);border:3px solid rgba(243,240,231,.7);border-radius:40px;padding:6px 22px}
+.flag{text-decoration:underline wavy #D9B46F;text-decoration-thickness:5px;text-underline-offset:20px}
+.fix{color:#E6C892;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:6px;text-underline-offset:18px}
+.strike{color:#8d887c;text-decoration:line-through;text-decoration-color:var(--gold);text-decoration-thickness:6px}
+/* B2 transcript */
+#tr{width:1800px;height:420px;padding:40px 60px}
+#tr .top{display:flex;justify-content:space-between}
+#tr .line{margin-top:70px;font:600 96px/1.3 Plex,sans-serif;color:var(--iv);text-align:right;direction:rtl}
+.spk{width:640px;height:230px;padding:34px 44px}
+.spk .n{font:600 72px Sw,sans-serif;color:var(--iv)}
+.spk .s{margin-top:14px;font:500 38px Sw,sans-serif;color:var(--goldt);letter-spacing:.06em}
+/* B4 language panels */
+.lp{width:1700px;height:250px;padding:0 54px;display:flex;align-items:center;gap:46px}
+.lp .code{flex:none;font:700 44px Sw,sans-serif;color:var(--ink);background:var(--gold);border-radius:14px;padding:8px 20px;letter-spacing:.06em}
+.lp .t{font:500 64px/1.2 Sw,sans-serif;color:var(--iv)}
+.lp .t.ar{font:600 74px/1.25 Plex,sans-serif;text-align:right;flex:1}
+/* B5 lecture screen title card */
+#lec{width:1600px;height:900px;background:#E9E3D3}
+#lec .bd{position:absolute;left:0;right:0;top:0;height:640px;background:linear-gradient(180deg,#203041,#2E4A5C)}
+#lec .ray{position:absolute;left:300px;top:170px;width:1000px;height:300px}
+#lec .card{position:absolute;left:70px;bottom:70px;background:var(--iv);border-left:14px solid var(--gold);padding:26px 40px;font:600 70px Sw,sans-serif;color:#1d241c}
+/* B6 monitor screen and cards */
+#scr{width:2000px;height:1200px;background:#121812;overflow:hidden}
+#scr .pic{position:absolute;inset:0;background:linear-gradient(180deg,#26332a 0%,#4b5640 30%,#a08257 52%,#e6c993 61%,#2b3a33 61.4%,#1c2722 80%,#141c17 100%)}
+#scr .sun{position:absolute;left:975px;top:565px;width:150px;height:150px;border-radius:50%;background:#f4dfb3;box-shadow:0 0 90px 40px rgba(240,205,140,.45)}
+#scr .lang{position:absolute;right:70px;top:48px}
+#scr .sa{position:absolute;left:0;right:0;bottom:250px;text-align:center;font:600 88px/1.3 Plex,sans-serif;color:var(--iv);text-shadow:0 4px 14px rgba(0,0,0,.75);direction:rtl}
+#scr .se{position:absolute;left:0;right:0;bottom:110px;text-align:center;font:500 62px/1.2 Sw,sans-serif;color:var(--iv);text-shadow:0 3px 10px rgba(0,0,0,.75)}
+.kc{background:var(--iv);border-radius:26px;padding:24px 44px 20px;border:4px solid var(--gold);display:inline-block}
+.kc .row{display:flex;align-items:center;gap:30px;font:600 86px/1.2 Plex,sans-serif;white-space:nowrap}
+.kc .row.en{direction:ltr;font:600 76px/1.2 Sw,sans-serif}
+.kc .old{color:#7c776c;position:relative}
+.kc.k1 .old::after{content:'';position:absolute;left:-6px;right:-6px;top:52%;height:7px;border-radius:4px;background:var(--gold)}
+.kc .new{color:var(--g)}
+.kc .lab{margin-top:8px;display:flex;justify-content:space-between;align-items:center;font:600 30px Sw,sans-serif;letter-spacing:.12em;color:#8a7246}
+.kc .tick{width:44px;height:44px;border-radius:50%;background:var(--g);display:flex;align-items:center;justify-content:center}
+.kc.k0 .hide{visibility:hidden}
+.ok{width:900px;height:200px;display:flex;align-items:center;gap:30px;padding:0 40px;font:600 60px Sw,sans-serif;color:var(--iv)}
+.ok .dot{width:90px;height:90px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center}
+/* B7 QC */
+#file{width:1200px;height:1500px;padding:56px 60px;background:var(--iv);border-radius:30px;border:5px solid var(--gold)}
+#file .h{font:600 40px Sw,sans-serif;letter-spacing:.12em;color:#8a7246}
+#file .c{margin-top:34px;border-top:3px solid rgba(53,65,49,.2);padding-top:24px}
+#file .tc{font:500 32px Sw,sans-serif;color:#6f6a5f}
+#file .l{margin-top:8px;font:600 60px/1.3 Plex,sans-serif;color:#1d241c;direction:rtl;text-align:right}
+#file .l.en{direction:ltr;text-align:left;font:500 54px/1.3 Sw,sans-serif}
+.gl{width:720px;height:300px;text-align:center}
+.gl .v{font:700 130px/1 Sw,sans-serif;color:var(--iv)}
+.gl .a{margin-top:16px;font:500 40px Sw,sans-serif;color:var(--iv)}
+.gl .b{margin-top:8px;font:500 34px Sw,sans-serif;color:var(--goldt)}
+#cnt{width:1000px;height:160px;text-align:center;font:600 80px Sw,sans-serif;color:var(--iv)}
+/* B8 metadata */
+#meta{width:1500px;height:1500px;padding:60px 70px;background:rgba(20,27,19,.95);border-radius:34px;border:4px solid rgba(203,184,149,.6)}
+#meta .ti{font:700 104px/1.05 Sw,sans-serif;color:var(--iv)}
+#meta .ep{margin-top:16px;font:500 42px Sw,sans-serif;color:var(--mut)}
+#meta .chips{margin-top:30px;display:flex;gap:18px}
+#meta .chips span{font:500 38px Sw,sans-serif;color:var(--iv);border:3px solid rgba(243,240,231,.55);border-radius:40px;padding:6px 24px}
+#meta .k{margin-top:44px;font:600 30px Sw,sans-serif;letter-spacing:.16em;color:var(--goldt)}
+#meta .syn{margin-top:12px;font:500 46px/1.35 Sw,sans-serif;color:var(--iv)}
+#meta .ch{margin-top:10px;font:500 44px/1.5 Sw,sans-serif;color:var(--iv)}
+#meta .ch b{display:inline-block;width:170px;font-weight:600;color:var(--goldt)}
+#meta .two{display:flex;gap:80px}
+/* B9 shot chips */
+.sh{width:880px;height:300px;padding:30px 36px;background:rgba(20,27,19,.95);border-radius:24px;border:3px solid rgba(203,184,149,.5)}
+.sh .r1{display:flex;justify-content:space-between;align-items:center}
+.sh .d{margin-top:24px;font:500 50px/1.2 Sw,sans-serif;color:var(--iv)}
+.sh .tg{margin-top:16px;font:500 34px Sw,sans-serif;color:var(--mut)}
+.sh .tc{font:500 34px Sw,sans-serif;color:var(--goldt)}
+/* B10 markers */
+.mk{width:620px;height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.mk .a{font:600 58px Sw,sans-serif;color:var(--iv)}
+.mk .b{margin-top:6px;font:500 42px Sw,sans-serif;color:var(--goldt)}
+/* B11 search */
+#q{width:1700px;height:200px;padding:0 60px;display:flex;align-items:center;gap:36px;background:var(--iv);border-radius:100px;border:5px solid var(--gold)}
+#q .t{font:500 72px Sw,sans-serif;color:#1d241c;white-space:nowrap}
+#res{width:1700px;height:560px;padding:44px 56px;background:rgba(20,27,19,.96);border-radius:30px;border:4px solid var(--gold)}
+#res .r1{display:flex;justify-content:space-between;align-items:center}
+#res .who{font:500 44px Sw,sans-serif;color:var(--mut)}
+#res .tc{font:700 64px Sw,sans-serif;color:#E6C892}
+#res .qe{margin-top:36px;font:500 70px/1.2 Sw,sans-serif;color:var(--iv)}
+#res .qa{margin-top:22px;font:600 76px/1.3 Plex,sans-serif;color:var(--iv);direction:rtl;text-align:right}
+#tl{width:1800px;height:120px;font:500 40px Sw,sans-serif;color:var(--mut);display:flex;justify-content:space-between;align-items:flex-end}
+/* B12 layer slabs */
+.ly{width:1400px;height:150px;padding:0 54px;display:flex;align-items:center;justify-content:space-between;background:rgba(20,27,19,.95);border:3px solid rgba(203,184,149,.55);border-radius:22px}
+.ly .n{font:600 64px Sw,sans-serif;color:var(--iv)}
+.ly .i{font:600 40px Sw,sans-serif;color:var(--goldt);letter-spacing:.1em}
+</style></head><body>
+
+<!-- B2 -->
+<section id="TRL" style="width:1800px;height:420px"><div id="tr" class="panel"><div class="top"><span class="tag">TRANSCRIPT</span><span class="tag">00:41:05.2</span></div>
+<div class="line">هنشوف بعض هنا بكرة قبل المغرب</div></div></section>
+<section id="SPK1" style="width:640px;height:230px"><div class="spk panel"><div class="n">Layla</div><div class="s">Speaker 1</div></div></section>
+<section id="SPK2" style="width:640px;height:230px"><div class="spk panel"><div class="n">Omar</div><div class="s">Speaker 2</div></div></section>
+
+<!-- B4 -->
+<section id="LAR" style="width:1700px;height:250px"><div class="lp panel"><span class="code">AR</span><span class="t ar">سنلتقي هنا غدًا قبل المغرب</span></div></section>
+<section id="LEN" style="width:1700px;height:250px"><div class="lp panel"><span class="code">EN</span><span class="t">We’ll meet here tomorrow before sunset</span></div></section>
+<section id="LTR" style="width:1700px;height:250px"><div class="lp panel"><span class="code">TR</span><span class="t">Yarın gün batmadan burada buluşacağız</span></div></section>
+<section id="LFR" style="width:1700px;height:250px"><div class="lp panel"><span class="code">FR</span><span class="t" style="font-size:54px">On se retrouve ici demain,<br>avant le coucher du soleil</span></div></section>
+<section id="LID" style="width:1700px;height:250px"><div class="lp panel"><span class="code">ID</span><span class="t" style="font-size:54px">Kita bertemu di sini besok<br>sebelum matahari terbenam</span></div></section>
+
+<!-- B5 -->
+<section id="LEC" style="width:1600px;height:900px"><div id="lec"><div class="bd"></div>
+<svg class="ray" viewBox="0 0 1000 300"><path d="M0 150H420L560 60" stroke="#F3E3B8" stroke-width="10" fill="none"/><path d="M420 150 L560 250" stroke="rgba(243,227,184,.4)" stroke-width="8" fill="none"/><rect x="420" y="20" width="18" height="260" fill="rgba(243,240,231,.35)"/></svg>
+<div class="card">Lecture 4: How light bends</div></div></section>
+
+<!-- B6 monitor (S0 both drafts, S1 EN fixed, S2 both fixed) -->
+<section id="S0" style="width:2000px;height:1200px"><div id="scr"><div class="pic"></div><div class="sun"></div><span class="lang chip">AR · EN</span>
+<div class="sa">هنشوف بعض هنا <span class="flag">بكرة</span> قبل المغرب</div><div class="se">We’ll meet here tomorrow <span class="flag">after</span> sunset</div></div></section>
+<section id="S1" style="width:2000px;height:1200px"><div id="scr"><div class="pic"></div><div class="sun"></div><span class="lang chip">AR · EN</span>
+<div class="sa">هنشوف بعض هنا <span class="flag">بكرة</span> قبل المغرب</div><div class="se">We’ll meet here tomorrow <span class="fix">before</span> sunset</div></div></section>
+<section id="S2" style="width:2000px;height:1200px"><div id="scr"><div class="pic"></div><div class="sun"></div><span class="lang chip">AR · EN</span>
+<div class="sa">سنلتقي هنا <span class="fix">غدًا</span> قبل المغرب</div><div class="se">We’ll meet here tomorrow <span class="fix">before</span> sunset</div></div></section>
+<section id="KE0" style="width:820px;height:250px"><div class="kc k0"><div class="row en"><span class="old">after</span><svg class="hide" width="70" height="40" viewBox="0 0 70 40"><path d="M4 20H62M48 6 62 20 48 34" fill="none" stroke="#B0925E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="new hide">before</span></div>
+<div class="lab"><span>MEANING</span><span class="tick hide"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M5 13.5l5.5 5.5L21 7.5" fill="none" stroke="#F3F0E7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div></section>
+<section id="KE1" style="width:820px;height:250px"><div class="kc k1"><div class="row en"><span class="old">after</span><svg width="70" height="40" viewBox="0 0 70 40"><path d="M4 20H62M48 6 62 20 48 34" fill="none" stroke="#B0925E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="new">before</span></div>
+<div class="lab"><span>MEANING</span><span class="tick"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M5 13.5l5.5 5.5L21 7.5" fill="none" stroke="#F3F0E7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div></section>
+<section id="KA0" style="width:820px;height:250px" dir="rtl"><div class="kc k0" dir="ltr"><div class="row ar"><span class="old">بكرة</span><svg class="hide" width="70" height="40" viewBox="0 0 70 40"><path d="M66 20H8M22 6 8 20l14 14" fill="none" stroke="#B0925E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="new hide">غدًا</span></div>
+<div class="lab"><span class="tick hide"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M5 13.5l5.5 5.5L21 7.5" fill="none" stroke="#F3F0E7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>REGISTER</span></div></div></section>
+<section id="KA1" style="width:820px;height:250px" dir="rtl"><div class="kc k1" dir="ltr"><div class="row ar"><span class="old">بكرة</span><svg width="70" height="40" viewBox="0 0 70 40"><path d="M66 20H8M22 6 8 20l14 14" fill="none" stroke="#B0925E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="new">غدًا</span></div>
+<div class="lab"><span class="tick"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M5 13.5l5.5 5.5L21 7.5" fill="none" stroke="#F3F0E7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>REGISTER</span></div></div></section>
+<section id="OK" style="width:900px;height:200px"><div class="ok panel"><span class="dot"><svg width="54" height="54" viewBox="0 0 26 26"><path d="M5 13.5l5.5 5.5L21 7.5" fill="none" stroke="#141B13" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Editor</span><span style="color:#CBB895">Checked</span></div></section>
+
+<!-- B7 -->
+<section id="FILE" style="width:1200px;height:1500px"><div id="file"><div class="h">AR · 48 min</div>
+<div class="c"><div class="tc">00:41:03,600  →  00:41:05,000</div><div class="l">[أمواج البحر]</div></div>
+<div class="c"><div class="tc">00:41:05,200  →  00:41:08,000</div><div class="l">[ليلى] سنلتقي هنا غدًا قبل المغرب</div></div>
+<div class="c"><div class="tc">00:41:05,200  →  00:41:08,000</div><div class="l en">We’ll meet here tomorrow before sunset</div></div>
+<div class="c"><div class="tc">00:12:06</div><div class="l">المحاضرة 4: كيف ينحني الضوء</div></div>
+<div class="c"><div class="tc">00:41:12</div><div class="l">«مع السلامة يا عمر، إلى الغد»</div></div></div></section>
+<section id="G1" style="width:720px;height:300px"><div class="gl"><div class="v">39</div><div class="a">longest line</div><div class="b">limit 42</div></div></section>
+<section id="G2" style="width:720px;height:300px"><div class="gl"><div class="v">14</div><div class="a">fastest cue</div><div class="b">limit 20 per second</div></div></section>
+<section id="G3" style="width:720px;height:300px"><div class="gl"><div class="v">0</div><div class="a">open errors</div><div class="b">&nbsp;</div></div></section>
+<section id="CNT" style="width:1000px;height:160px"><div id="cnt">612 lines checked</div></section>
+
+<!-- B8 -->
+<section id="META" style="width:1500px;height:1500px"><div id="meta"><div class="tag">METADATA</div>
+<div class="ti" style="margin-top:22px">The Coast Road</div><div class="ep">Episode 3   ·   48 min</div>
+<div class="chips"><span>drama</span><span>family</span><span>series episode</span></div>
+<div class="k">SYNOPSIS</div><div class="syn">Two old friends meet at the harbour on the evening before she leaves.</div>
+<div class="k">CHAPTERS</div><div class="ch"><b>00:00</b>Arrival<br><b>18:40</b>The harbour at night<br><b>41:05</b>Before sunset</div>
+<div class="two"><div><div class="k">PEOPLE</div><div class="ch">Layla Haddad<br>Omar Saleh</div></div><div><div class="k">PLACES</div><div class="ch">Old harbour</div></div></div></div></section>
+
+<!-- B9 -->
+<section id="SH1" style="width:880px;height:300px"><div class="sh"><div class="r1"><span class="chip">dialogue</span><span class="tc">00:02:11</span></div><div class="d">Two people talk by the sea</div><div class="tg">harbour</div></div></section>
+<section id="SH2" style="width:880px;height:300px"><div class="sh"><div class="r1"><span class="chip">lecture</span><span class="tc">00:12:06</span></div><div class="d">Lecturer faces a full hall</div><div class="tg">hall</div></div></section>
+<section id="SH3" style="width:880px;height:300px"><div class="sh"><div class="r1"><span class="chip">audience</span><span class="tc">00:18:40</span></div><div class="d">Audience watches, close up</div><div class="tg">cinema</div></div></section>
+<section id="SH4" style="width:880px;height:300px"><div class="sh"><div class="r1"><span class="chip">broll</span><span class="tc">00:27:03</span></div><div class="d">Busy city street</div><div class="tg">street</div></div></section>
+<section id="SH5" style="width:880px;height:300px"><div class="sh"><div class="r1"><span class="chip">character</span><span class="tc">00:41:05</span></div><div class="d">Woman with her phone</div><div class="tg">layla</div></div></section>
+
+<!-- B10 -->
+<section id="MK1" style="width:620px;height:170px"><div class="mk panel"><div class="a">tension</div><div class="b">18:40</div></div></section>
+<section id="MK2" style="width:620px;height:170px"><div class="mk panel"><div class="a">empathy</div><div class="b">41:10</div></div></section>
+
+<!-- B11 -->
+<section id="Q" style="width:1700px;height:200px"><div id="q"><svg width="70" height="70" viewBox="0 0 40 40"><circle cx="17" cy="17" r="11" fill="none" stroke="#354131" stroke-width="4"/><path d="M25 25l9 9" stroke="#354131" stroke-width="4" stroke-linecap="round"/></svg><span class="t">the moment she says goodbye</span></div></section>
+<section id="RES" style="width:1700px;height:560px"><div id="res"><div class="r1"><span class="who">Layla Haddad   ·   Before sunset</span><span class="tc">41:12</span></div>
+<div class="qe">“Goodbye, Omar. Until tomorrow”</div><div class="qa">«مع السلامة يا عمر، إلى الغد»</div></div></section>
+<section id="TL" style="width:1800px;height:120px"><div id="tl"><span>00:00</span><span>48:00</span></div></section>
+
+<!-- B12 -->
+<section id="Y01" style="width:1400px;height:150px"><div class="ly"><span class="n">Picture</span><span class="i">01</span></div></section>
+<section id="Y02" style="width:1400px;height:150px"><div class="ly"><span class="n">Transcript</span><span class="i">02</span></div></section>
+<section id="Y03" style="width:1400px;height:150px"><div class="ly"><span class="n">Speakers</span><span class="i">03</span></div></section>
+<section id="Y04" style="width:1400px;height:150px"><div class="ly"><span class="n">Captions and SDH</span><span class="i">04</span></div></section>
+<section id="Y05" style="width:1400px;height:150px"><div class="ly"><span class="n">Subtitles</span><span class="i">05</span></div></section>
+<section id="Y06" style="width:1400px;height:150px"><div class="ly"><span class="n">On-screen text</span><span class="i">06</span></div></section>
+<section id="Y07" style="width:1400px;height:150px"><div class="ly"><span class="n">Expert check</span><span class="i">07</span></div></section>
+<section id="Y08" style="width:1400px;height:150px"><div class="ly"><span class="n">QC</span><span class="i">08</span></div></section>
+<section id="Y09" style="width:1400px;height:150px"><div class="ly"><span class="n">Metadata</span><span class="i">09</span></div></section>
+<section id="Y10" style="width:1400px;height:150px"><div class="ly"><span class="n">Scenes</span><span class="i">10</span></div></section>
+<section id="Y11" style="width:1400px;height:150px"><div class="ly"><span class="n">Emotion</span><span class="i">11</span></div></section>
+<section id="Y12" style="width:1400px;height:150px"><div class="ly"><span class="n">Search</span><span class="i">12</span></div></section>
+
+<script>
+const h = (location.hash || '#TRL').slice(1).split('.');
+const s = document.getElementById(h[0]);
+s.classList.add('on');
+if (h[1] === 'L') document.body.classList.add('L');
+</script>
+</body></html>

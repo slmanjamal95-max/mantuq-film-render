@@ -41,10 +41,10 @@ jobs:
           find kit \( -iname '*licen*' -o -iname '*readme*' \) -type f -size -64k -exec sh -c 'echo "===== $1"; cat "$1"' _ {} \; | tee res/licence_text.txt
           cp kit/ZIP_SHA256.txt res/ || true
           du -sh kit; find kit -type f | head -300 > res/kit_files.txt
-      - name: probe
+      - name: character probe
         run: |
-          ./bl/blender -b --factory-startup -P film/kitprobe.py -- $PWD/kit $PWD/res 2>&1 | grep -vE '^(Fra:|Saved:| Time:)' | tail -400 > res/probe_log.txt || true
-          tail -40 res/probe_log.txt
+          ./bl/blender -b --factory-startup -P film/charprobe.py -- $PWD/kit $PWD/res 2>&1 | grep -vE '^(Fra:|Saved:| Time:)' | tail -600 > res/probe_log.txt || true
+          tail -60 res/probe_log.txt
       - name: push results to orphan branch out-kit
         run: |
           cd res

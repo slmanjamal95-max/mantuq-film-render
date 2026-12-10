@@ -1,0 +1,72 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Full-frame 2D layers drawn over the 3D frames (1920x1080, transparent): the 13 captions as v2, the B0 frame
+     brackets and timecode, the B3 SDH cues, the B5 on-screen-text cue, and the end card states. -->
+<style>
+@font-face{font-family:Plex;src:url(../fonts/IBMPlexSansArabic-Medium.ttf);font-weight:500}
+@font-face{font-family:Plex;src:url(../fonts/IBMPlexSansArabic-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Sw;src:url(../fonts/Switzer-Regular.woff2);font-weight:400}
+@font-face{font-family:Sw;src:url(../fonts/Switzer-Medium.woff2);font-weight:500}
+@font-face{font-family:Sw;src:url(../fonts/Switzer-Semibold.woff2);font-weight:600}
+@font-face{font-family:Sw;src:url(../fonts/Switzer-Bold.woff2);font-weight:700}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:transparent}
+section{display:none;position:absolute;inset:0}
+section.on{display:block}
+.cap{position:absolute;right:140px;bottom:118px;text-align:right}
+.cap .n{display:flex;justify-content:flex-end;align-items:center;gap:22px;font:500 19px Sw,sans-serif;letter-spacing:2px;color:#CBB895;margin-bottom:14px}
+.cap .n i{display:block;width:64px;height:3px;background:#B0925E}
+.cap .t{font:700 62px/1.12 Sw,sans-serif;letter-spacing:-.5px;color:#F3F0E7;text-shadow:0 2px 18px rgba(0,0,0,.55)}
+.br{position:absolute;width:44px;height:44px;border-color:#B0925E;border-style:solid;border-width:0}
+.tc{position:absolute;font:500 20px Sw,sans-serif;letter-spacing:1.5px;color:rgba(243,240,231,.75)}
+.sdh{position:absolute;left:0;right:0;bottom:300px;text-align:center}
+.sdh span{display:inline-block;direction:rtl;font:600 60px/1.35 Plex,sans-serif;color:#F3F0E7;background:rgba(10,12,10,.62);padding:6px 26px 10px;border-radius:8px}
+.sdh b{color:#E6C892;font-weight:600}
+.cc{position:absolute;right:150px;top:110px;font:700 26px Sw,sans-serif;color:#F3F0E7;border:3px solid rgba(243,240,231,.85);border-radius:8px;padding:4px 12px;letter-spacing:1px}
+.ost{position:absolute;right:150px;top:170px;width:620px;padding:34px 40px 40px;background:rgba(20,27,19,.92);border:3px solid rgba(203,184,149,.55);border-radius:24px}
+.ost .k{font:600 22px Sw,sans-serif;letter-spacing:3px;color:#CBB895}
+.ost .m{margin-top:14px;font:500 22px Sw,sans-serif;color:rgba(243,240,231,.7)}
+.ost .e{margin-top:22px;font:600 40px Sw,sans-serif;color:#F3F0E7;padding-bottom:22px;border-bottom:2px solid rgba(203,184,149,.5)}
+.ost .a{margin-top:22px;direction:rtl;font:600 48px/1.35 Plex,sans-serif;color:#F3F0E7}
+.end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.end img{width:520px;height:auto;display:block}
+.end .rule{width:120px;height:3px;background:#B0925E;margin-top:44px;border-radius:2px}
+.end .en{margin-top:36px;font:500 46px/1.2 Sw,sans-serif;color:#F3F0E7}
+.end .ar{margin-top:18px;direction:rtl;font:500 50px/1.4 Plex,sans-serif;color:#F3F0E7}
+.end .d{margin-top:34px;font:400 32px Sw,sans-serif;color:rgba(243,240,231,.85)}
+.end .url{margin-top:16px;font:500 28px Sw,sans-serif;color:#CBB895;letter-spacing:.08em}
+.hide{visibility:hidden}
+</style></head><body>
+<section id="C01"><div class="cap"><div class="n">01<i></i></div><div class="t">Every video holds more than its words</div></div></section>
+<section id="C02"><div class="cap"><div class="n">02<i></i></div><div class="t">Picture and speech in</div></div></section>
+<section id="C03"><div class="cap"><div class="n">03<i></i></div><div class="t">Every word, and who said it</div></div></section>
+<section id="C04"><div class="cap"><div class="n">04<i></i></div><div class="t">Captions with SDH</div></div></section>
+<section id="C05"><div class="cap"><div class="n">05<i></i></div><div class="t">Subtitles in 11+ languages</div></div></section>
+<section id="C06"><div class="cap"><div class="n">06<i></i></div><div class="t">It reads the screen</div></div></section>
+<section id="C07"><div class="cap"><div class="n">07<i></i></div><div class="t">An expert checks every line</div></div></section>
+<section id="C08"><div class="cap"><div class="n">08<i></i></div><div class="t">Then it passes QC</div></div></section>
+<section id="C09"><div class="cap"><div class="n">09<i></i></div><div class="t">Titles, synopses, chapters</div></div></section>
+<section id="C10"><div class="cap"><div class="n">10<i></i></div><div class="t">Every shot, described</div></div></section>
+<section id="C11"><div class="cap"><div class="n">11<i></i></div><div class="t">Where the feeling turns</div></div></section>
+<section id="C12"><div class="cap"><div class="n">12<i></i></div><div class="t">Search by meaning</div></div></section>
+<section id="C13"><div class="cap"><div class="n">13<i></i></div><div class="t">Every layer of your video</div></div></section>
+
+<section id="BRK">
+<i class="br" style="left:300px;top:150px;border-left-width:4px;border-top-width:4px"></i>
+<i class="br" style="right:300px;top:150px;border-right-width:4px;border-top-width:4px"></i>
+<i class="br" style="left:300px;top:796px;border-left-width:4px;border-bottom-width:4px"></i>
+<i class="br" style="right:300px;top:796px;border-right-width:4px;border-bottom-width:4px"></i>
+<span class="tc" style="left:304px;top:852px">00:00:04:12</span></section>
+
+<section id="SDH1"><span class="cc">CC</span><div class="sdh"><span>[أمواج البحر]</span></div></section>
+<section id="SDH2"><span class="cc">CC</span><div class="sdh"><span><b>[ليلى]</b> سنلتقي هنا غدًا قبل المغرب</span></div></section>
+
+<section id="OST0"><div class="ost"><div class="k">◆ ON-SCREEN TEXT</div><div class="m">00:12:06   ·   Title card, lower left</div><div class="e">Lecture 4: How light bends</div><div class="a hide">المحاضرة 4: كيف ينحني الضوء</div></div></section>
+<section id="OST1"><div class="ost"><div class="k">◆ ON-SCREEN TEXT</div><div class="m">00:12:06   ·   Title card, lower left</div><div class="e">Lecture 4: How light bends</div><div class="a">المحاضرة 4: كيف ينحني الضوء</div></div></section>
+
+<section id="E1"><div class="end"><img src="../logo.svg" alt=""><div class="rule hide"></div><div class="en hide">We translate what’s said, and understand what’s seen.</div><div class="ar hide">نترجم ما يُقال، ونحلّل ما يُرى.</div><div class="d hide">Video intelligence, end to end</div><div class="url hide">mantuqstudio.com</div></div></section>
+<section id="E2"><div class="end"><img src="../logo.svg" alt=""><div class="rule"></div><div class="en">We translate what’s said, and understand what’s seen.</div><div class="ar">نترجم ما يُقال، ونحلّل ما يُرى.</div><div class="d hide">Video intelligence, end to end</div><div class="url hide">mantuqstudio.com</div></div></section>
+<section id="E3"><div class="end"><img src="../logo.svg" alt=""><div class="rule"></div><div class="en">We translate what’s said, and understand what’s seen.</div><div class="ar">نترجم ما يُقال، ونحلّل ما يُرى.</div><div class="d">Video intelligence, end to end</div><div class="url">mantuqstudio.com</div></div></section>
+<script>
+document.getElementById((location.hash || '#C01').slice(1)).classList.add('on');
+</script>
+</body></html>
