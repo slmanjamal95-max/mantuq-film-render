@@ -22,8 +22,10 @@ PAL = dict(green='#354131', gold='#B0925E', ivory='#F3F0E7', skin='#C8946E', ski
            seat='#7A3B32', wood2='#4E3A2E', lamp='#E8D2A0', dark='#151A14', lip='#8A4A3C')
 
 def reset():
+    global BLACK
     bpy.ops.wm.read_factory_settings(use_empty=True)
-    TEXT.clear(); NOLINE.clear(); VALS.clear()
+    TEXT.clear(); NOLINE.clear(); VALS.clear(); MATS.clear(); BLACK = None
+    C['DIM'] = 1.0
     sc = bpy.context.scene; sc.render.fps = FPS
     return sc
 
