@@ -365,7 +365,7 @@ def b6():
         ringv = 0.0; rr = 0.001
         for tf in TAPS:
             rk = (f - tf) / 8.0
-            if 0 <= rk <= 1: ringv = 0.9 * (1 - ease(rk)); rr = 0.008 + 0.03 * ease(rk); rg.location = (TE if tf == TAPS[0] else TA) + NRM * 0.003
+            if 0 <= rk <= 1: ringv = 0.9 * (1 - ease(rk)); rr = 0.004 + 0.008 * ease(rk); rg.location = (TE if tf == TAPS[0] else TA) + RIGHT * 0.004 + NRM * 0.003   # small, outside the card: no letter under it
         setval('RING', ringv); rg.scale = (rr, rr, rr * 0.4)
     def camf(f):
         t = f / 25.0
@@ -544,13 +544,13 @@ def b12():
         press = ease((t - 1.8) / 0.5)
         for i, (bx, tp, z) in enumerate(slabs):
             k = eout((t - 0.15 * i) / 0.25)
-            setval('YS%d' % i, k * (1 - press))
+            setval('YS%d' % i, k * max(0.0, 1 - press * 1.35))
             zz = z * (1 - press) + 0.05 * press
             bx.location.z = zz; tp.location.z = zz
             bx.location.x = tp.location.x = -0.75 - 0.5 * (1 - k)
             bx.scale.z = max(0.02, 1 - press); bx.hide_render = k <= 0.001 or press >= 0.98
         s = 1 - ease((t - 2.4) / 0.25)
-        line.hide_render = press < 0.6; line.scale.x = max(0.01, s)
+        line.hide_render = press < 0.97; line.scale.x = max(0.01, s)   # the line appears only once every label has gone
         for d in dia:
             d.hide_render = t < 2.4
             d.scale = (eout((t - 2.4) / 0.2),) * 3

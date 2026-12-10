@@ -52,7 +52,7 @@ jobs:
         run: |
           mkdir -p logs
           ./bl/blender -b --factory-startup -P film/film.py -- $PWD/tex_out $PWD/thumbs $PWD/kit $PWD/thumbs thumbs > logs/thumbs.txt 2>&1 || true
-          grep -E "THUMB|RENDERED|HEAD|Error|Traceback|line [0-9]" logs/thumbs.txt | head -80
+          grep -E "THUMB|RENDERED|HEAD|Traceback|line [0-9]" logs/thumbs.txt || true
           ls thumbs | wc -l; test -f thumbs/street.png
       - name: on failure, push the logs to orphan branch out-log
         if: failure()
@@ -92,7 +92,7 @@ jobs:
         run: |
           mkdir -p fr out
           ./bl/blender -b --factory-startup -P film/film.py -- $PWD/tex_out $PWD/thumbs $PWD/kit $PWD/fr "${{ matrix.frames }}" > log.txt 2>&1 || true
-          grep -E "FRAME|BUILT|RENDERED|HEAD|Error|Traceback|line [0-9]" log.txt | head -400
+          grep -E "BUILT|RENDERED|HEAD|Traceback|line [0-9]" log.txt || true
           grep -E "FRAME|BUILT|RENDERED|Traceback|Error|line [0-9]" log.txt > out/time-${{ matrix.part }}.txt || true
           test -n "$(ls fr/f*.png)"
       - name: overlay check and package
