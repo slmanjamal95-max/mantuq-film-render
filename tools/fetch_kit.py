@@ -25,7 +25,6 @@ j = json.loads(get(PAGE + '/download_url', {'csrf_token': csrf}, xhr=True))
 dl = j['url']
 print('download page reached')
 dhtml = get(dl).decode('utf-8', 'ignore')
-key = dl.rstrip('/').split('/')[-1]
 ups = re.findall(r'data-upload_id="(\d+)".{0,800}?class="name"[^>]*>([^<]+)<', dhtml, re.S)
 if not ups:
     ups = [(m.group(1), m.group(2)) for m in re.finditer(r'upload_id[^0-9]{0,6}(\d+).{0,600}?title="([^"]+\.zip)"', dhtml, re.S)]
@@ -36,12 +35,11 @@ if not std:
 uid, name = std[0]
 csrf2 = re.search(r'name="csrf_token" value="([^"]+)"', dhtml)
 tok = csrf2.group(1) if csrf2 else csrf
-raw = get(PAGE + '/file/%s?source=game_download&key=%s' % (uid, key), {'csrf_token': tok}, xhr=True)
+# The page's own script sends no key on a free download page: only source, after_download_lightbox and as_props.
+raw = get(PAGE + '/file/%s?source=game_download&after_download_lightbox=1&as_props=1' % uid, {'csrf_token': tok}, xhr=True)
 j = json.loads(raw)
 if 'url' not in j:
-    print('file endpoint answered keys', list(j.keys()), str(j)[:300])
-    raw = get(PAGE + '/file/%s?source=game_download&key=%s&after_download_lightbox=true' % (uid, key), {'csrf_token': csrf}, xhr=True)
-    j = json.loads(raw); print('second try keys', list(j.keys()), str(j)[:300])
+    sys.exit('file endpoint answered %s' % str(j)[:300])
 url = j['url']
 dest = os.path.join(out, 'kit.zip')
 with op.open(url, timeout=600) as r, open(dest, 'wb') as f:
