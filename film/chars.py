@@ -61,14 +61,52 @@ class Char:
             th_l=bone(self.arm, 'thigh_l'), ca_l=bone(self.arm, 'calf_l'), ft_l=bone(self.arm, 'foot_l'),
             th_r=bone(self.arm, 'thigh_r'), ca_r=bone(self.arm, 'calf_r'), ft_r=bone(self.arm, 'foot_r'))
         self.fingers = {s: [pb for pb in self.arm.pose.bones if pb.name.lower().endswith('_' + s) and any(k in pb.name.lower() for k in ('thumb', 'index', 'middle', 'ring', 'pinky'))] for s in ('l', 'r')}
+        self._proportions()
         self.rest = {pb.name: pb.matrix.copy() for pb in self.arm.pose.bones}
-        bpy.context.view_layer.update()
-        hc, fwd, up, ec = self.head_frame(); fwd.z = 0; self.F0 = fwd.normalized()
+        self._head_rest()
         self._dress()
         self._add_hair()
         if cfg.get('scarf'): self._scarf()
         if cfg.get('glasses'): self._glasses()
         if cfg['legs'] == 'dress': self._skirt()
+
+    def _proportions(self):
+        """Slimmer than the kit's superhero build: girth down on the trunk and limbs (a bone's Y is its length),
+        the hands, feet and head compensated, the head a touch larger for the toon look."""
+        g = 0.84 if self.cfg['body'] == 'Male' else 0.9
+        def sc(pb, x, z): pb.scale = (x, 1.0, z)
+        B = self.B
+        sc(B['sp2'], 0.92, 0.95); sc(B['sp3'], 0.9 if self.cfg['body'] == 'Male' else 0.95, 0.93)
+        for s in ('l', 'r'):
+            sc(B['ua_' + s], g, g); sc(B['la_' + s], 0.95, 0.95)
+            sc(B['ha_' + s], 1 / (g * 0.95), 1 / (g * 0.95))
+            sc(B['th_' + s], 0.9, 0.9); sc(B['ca_' + s], 0.95, 0.95); sc(B['ft_' + s], 1 / 0.855, 1 / 0.855)
+        sp = B['sp3'].scale
+        B['neck'].scale = (1 / (sp[0] * 0.92), 1.0, 1 / (sp[2] * 0.95))
+        B['head'].scale = (1.07, 1.07, 1.07)
+        bpy.context.view_layer.update()
+
+    def _head_rest(self):
+        """Eye centre, head centre, forward and up at rest, stored in the head bone's own space."""
+        bpy.context.view_layer.update()
+        dg = bpy.context.evaluated_depsgraph_get()
+        eyes = next(o for o in self.meshes if 'eye' in o.name.lower() and 'brow' not in o.name.lower())
+        ev = eyes.evaluated_get(dg); pts = [ev.matrix_world @ v.co for v in ev.data.vertices]
+        ec = sum(pts, Vector()) / len(pts)
+        # head centre: the middle of the body vertices bound mostly to the head
+        hi = self.body.vertex_groups.find(self.B['head'].name)
+        be = self.body.evaluated_get(dg)
+        hv = [self.body.matrix_world @ self.body.data.vertices[i].co for i, v in enumerate(self.body.data.vertices) if any(g.group == hi and g.weight > 0.8 for g in v.groups)]
+        lo_ = min(p.z for p in hv); hi_ = max(p.z for p in hv)
+        cx = sum((p.x for p in hv)) / len(hv); cy = sum((p.y for p in hv)) / len(hv)
+        hc = Vector((cx, cy, ec.z + 0.0))
+        fwd = ec - hc; fwd.z = 0; fwd.normalize()
+        self.F0 = fwd.copy()
+        M = self.W(self.B['head']); Mi = M.inverted(); R3 = M.to_3x3().inverted()
+        self._ec, self._hc = Mi @ ec, Mi @ hc
+        self._fw, self._up = (R3 @ fwd), (R3 @ Vector((0, 0, 1)))
+        self.head_height = (lo_, hi_)
+        print('HEAD', self.key, 'eye z %.3f head z %.3f..%.3f fwd %s' % (ec.z, lo_, hi_, tuple(round(x, 2) for x in fwd)))
 
     # ---------- look ----------
     def _dress(self):
@@ -93,7 +131,7 @@ class Char:
         torso = [i for i, r in enumerate(vreg) if r == 'top' and any(k in names.get(g.group, '').lower() for g in me.vertices[i].groups if g.weight > 0.3 for k in ('spine', 'pelvis', 'clavicle'))]
         vg = self.body.vertex_groups.new(name='cloth'); vg2 = self.body.vertex_groups.new(name='torso')
         vg.add(cloth, 1.0, 'REPLACE'); vg2.add(torso, 1.0, 'REPLACE')
-        sm = self.body.modifiers.new('smooth', 'SMOOTH'); sm.factor = 0.9; sm.iterations = 18 if cfg['body'] == 'Female' else 10; sm.vertex_group = 'torso'
+        sm = self.body.modifiers.new('smooth', 'SMOOTH'); sm.factor = 0.9 if cfg['body'] == 'Female' else 0.0; sm.iterations = 18; sm.vertex_group = 'torso'
         dp = self.body.modifiers.new('loose', 'DISPLACE'); dp.strength = 0.018 if cfg['body'] == 'Female' else 0.010; dp.mid_level = 0; dp.vertex_group = 'cloth'
         # the armature modifier must run after: move ours to the top of the stack
         self._move_to(dp, 0); self._move_to(sm, 0)   # order: smooth, displace, then the armature
@@ -135,19 +173,11 @@ class Char:
         bpy.context.view_layer.update()
 
     def head_frame(self):
-        """World centre of the head, its forward and up vectors (rest pose of the current pose)."""
-        hb = self.B['head']; M = self.arm.matrix_world @ hb.matrix
-        eyes = next((o for o in self.meshes if 'eye' in o.name.lower() and 'brow' not in o.name.lower()), None)
-        dg = bpy.context.evaluated_depsgraph_get()
-        if eyes:
-            ev = eyes.evaluated_get(dg); pts = [ev.matrix_world @ v.co for v in ev.data.vertices]
-            ec = sum(pts, Vector()) / len(pts)
-        else:
-            ec = M.to_translation() + Vector((0, -0.1, 0.08))
-        hc = M.to_translation() + (M.to_3x3() @ Vector((0, 0.09, 0)))  # head bone points up its y axis
-        up = (M.to_3x3() @ Vector((0, 1, 0))).normalized()
-        fwd = (ec - hc); fwd = (fwd - up * fwd.dot(up)).normalized()
-        return hc, fwd, up, ec
+        """World head centre (eye height), forward, up and eye centre, following the head bone."""
+        bpy.context.view_layer.update()
+        M = self.W(self.B['head']); R3 = M.to_3x3()
+        fw = (R3 @ self._fw).normalized(); up = (R3 @ self._up).normalized()
+        return M @ self._hc, fw, up, M @ self._ec
 
     def _scarf(self):
         """Headscarf: a shell around the head and neck from the body's own vertices, open at the face, draped to the shoulders."""
@@ -167,7 +197,7 @@ class Char:
                 # leave the face open: in front of the head, between chin and brow, within 62 degrees of forward
                 h = d - up * d.dot(up); ang = math.degrees(h.angle(fwd)) if h.length > 1e-4 else 180
                 z = d.dot(up)
-                if ang < 62 and -0.085 < z < 0.07 and hw > 0.3: continue
+                if ang < 58 and -0.115 < z < 0.055 and hw > 0.3: continue
                 keep.add(v.index)
         dels = [v for v in bm.verts if v.index not in keep]
         bmesh.ops.delete(bm, geom=dels, context='VERTS')
