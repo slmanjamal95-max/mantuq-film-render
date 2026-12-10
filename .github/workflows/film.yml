@@ -50,8 +50,17 @@ jobs:
           rm -rf fonts
       - name: thumbnails (our own 3D scenes)
         run: |
-          ./bl/blender -b --factory-startup -P film/film.py -- $PWD/tex_out $PWD/thumbs $PWD/kit $PWD/thumbs thumbs 2>&1 | grep -E "THUMB|RENDERED|HEAD|Error|Traceback|line [0-9]" | head -80
+          mkdir -p logs
+          ./bl/blender -b --factory-startup -P film/film.py -- $PWD/tex_out $PWD/thumbs $PWD/kit $PWD/thumbs thumbs > logs/thumbs.txt 2>&1 || true
+          grep -E "THUMB|RENDERED|HEAD|Error|Traceback|line [0-9]" logs/thumbs.txt | head -80
           ls thumbs | wc -l; test -f thumbs/street.png
+      - name: on failure, push the logs to orphan branch out-log
+        if: failure()
+        run: |
+          mkdir -p logs; cp -r thumbs logs/ 2>/dev/null || true; cd logs
+          git init -q -b out-log; git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git add -A; git commit -qm "prep log ${{ github.sha }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" out-log
       - uses: actions/upload-artifact@v4
         with: {name: tex, path: tex_out/, retention-days: 3}
       - uses: actions/upload-artifact@v4
@@ -82,9 +91,9 @@ jobs:
       - name: render ${{ matrix.frames }}
         run: |
           mkdir -p fr out
-          ./bl/blender -b --factory-startup -P film/film.py -- $PWD/tex_out $PWD/thumbs $PWD/kit $PWD/fr "${{ matrix.frames }}" 2>&1 \
-            | tee log.txt | grep -E "FRAME|BUILT|RENDERED|HEAD|Error|Traceback|line [0-9]" | head -400
-          grep -E "FRAME|BUILT|RENDERED" log.txt > out/time-${{ matrix.part }}.txt || true
+          ./bl/blender -b --factory-startup -P film/film.py -- $PWD/tex_out $PWD/thumbs $PWD/kit $PWD/fr "${{ matrix.frames }}" > log.txt 2>&1 || true
+          grep -E "FRAME|BUILT|RENDERED|HEAD|Error|Traceback|line [0-9]" log.txt | head -400
+          grep -E "FRAME|BUILT|RENDERED|Traceback|Error|line [0-9]" log.txt > out/time-${{ matrix.part }}.txt || true
           test -n "$(ls fr/f*.png)"
       - name: overlay check and package
         run: |
@@ -98,6 +107,7 @@ jobs:
             ffmpeg -loglevel error -y -framerate 25 -start_number $first -i fr/f%04d.png -c:v libx264 -preset slow -crf 10 -pix_fmt yuv444p out/seg-${{ matrix.part }}.mp4
           fi
       - uses: actions/upload-artifact@v4
+        if: always()
         with: {name: 'r-${{ matrix.part }}', path: out/, retention-days: 3}
   collect:
     needs: [prep, render]
