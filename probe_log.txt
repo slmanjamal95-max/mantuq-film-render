@@ -1,0 +1,91 @@
+08:06:18 | INFO: Data are loaded, start creating Blender stuff
+08:06:18 | INFO: Blender create Mesh node Eyebrows
+08:06:18 | INFO: Blender create Mesh node Eyes
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+08:06:18 | ERROR: Missing image file (index 2): /home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png
+08:06:18 | INFO: Blender create Mesh node Superhero_Female
+08:06:18 | INFO: glTF import finished in 0.04s
+08:06:18 | INFO: Data are loaded, start creating Blender stuff
+08:06:18 | INFO: Blender create Mesh node Hair_Buns
+08:06:18 | INFO: glTF import finished in 0.01s
+08:06:18 | INFO: Data are loaded, start creating Blender stuff
+08:06:18 | INFO: Blender create Mesh node Face
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+08:06:18 | ERROR: Missing image file (index 0): /home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png
+08:06:18 | INFO: Blender create Mesh node Face.001
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+08:06:18 | ERROR: Missing image file (index 2): /home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png
+08:06:18 | INFO: Blender create Mesh node Sphere.005_Retopology.004
+08:06:18 | INFO: glTF import finished in 0.04s
+08:06:18 | INFO: Data are loaded, start creating Blender stuff
+08:06:18 | INFO: Blender create Mesh node Cylinder.002
+08:06:18 | INFO: glTF import finished in 0.01s
+08:06:18 | INFO: Data are loaded, start creating Blender stuff
+08:06:18 | INFO: Blender create Mesh node Plane.006
+08:06:18 | INFO: glTF import finished in 0.01s
+08:06:18 | INFO: Data are loaded, start creating Blender stuff
+08:06:18 | INFO: Blender create Mesh node Face
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png' not found
+08:06:18 | ERROR: Missing image file (index 0): /home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png
+08:06:18 | INFO: Blender create Mesh node Face.001
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+08:06:18 | ERROR: Missing image file (index 2): /home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png
+08:06:18 | INFO: Blender create Mesh node Sphere.005_Retopology.004
+08:06:18 | INFO: glTF import finished in 0.04s
+08:06:19 | INFO: Data are loaded, start creating Blender stuff
+08:06:19 | INFO: Blender create Mesh node Plane.002
+08:06:19 | INFO: glTF import finished in 0.01s
+08:06:19 | INFO: Data are loaded, start creating Blender stuff
+08:06:19 | INFO: Blender create Mesh node Plane.006
+08:06:19 | INFO: glTF import finished in 0.01s
+08:06:19 | INFO: Data are loaded, start creating Blender stuff
+08:06:19 | INFO: Blender create Mesh node Face
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png' not found
+08:06:19 | ERROR: Missing image file (index 0): /home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png
+08:06:19 | INFO: Blender create Mesh node Face.001
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+08:06:19 | ERROR: Missing image file (index 2): /home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png
+08:06:19 | INFO: Blender create Mesh node Sphere.005_Retopology.004
+08:06:19 | INFO: glTF import finished in 0.04s
+08:06:19 | INFO: Data are loaded, start creating Blender stuff
+08:06:19 | INFO: Blender create Mesh node Plane.002
+08:06:19 | INFO: glTF import finished in 0.01s
+Time: 00:01.71 (Saving: 00:00.06)
+
+Time: 00:01.69 (Saving: 00:00.06)
+
+Time: 00:01.81 (Saving: 00:00.06)
+
+Time: 00:01.84 (Saving: 00:00.07)
+
+Time: 00:01.94 (Saving: 00:00.07)
+
+Time: 00:02.02 (Saving: 00:00.07)
+
+Time: 00:02.31 (Saving: 00:00.07)
+
+Time: 00:01.85 (Saving: 00:00.07)
+
+Time: 00:01.81 (Saving: 00:00.07)
+
+Time: 00:01.80 (Saving: 00:00.07)
+
+Time: 00:01.68 (Saving: 00:00.07)
+
+Time: 00:01.80 (Saving: 00:00.07)
+
+HEAD layla eye z 1.660 head z 1.553..1.767 fwd (-0.0, -1.0, 0.0)
+HEAD omar eye z 1.701 head z 1.616..1.810 fwd (0.0, -1.0, 0.0)
+HEAD lecturer eye z 1.701 head z 1.616..1.810 fwd (0.0, -1.0, 0.0)
+HEAD expert eye z 1.701 head z 1.616..1.810 fwd (-0.0, -1.0, 0.0)
+BONES root pelvis spine_01 spine_02 spine_03 neck_01 Head clavicle_l upperarm_l lowerarm_l hand_l index_01_l index_02_l index_03_l index_04_leaf_l middle_01_l middle_02_l middle_03_l middle_04_leaf_l pinky_01_l pinky_02_l pinky_03_l pinky_04_leaf_l ring_01_l ring_02_l ring_03_l ring_04_leaf_l thumb_01_l thumb_02_l thumb_03_l thumb_04_leaf_l clavicle_r upperarm_r lowerarm_r hand_r index_01_r index_02_r index_03_r index_04_leaf_r middle_01_r middle_02_r middle_03_r middle_04_leaf_r pinky_01_r pinky_02_r pinky_03_r pinky_04_leaf_r ring_01_r ring_02_r ring_03_r ring_04_leaf_r thumb_01_r thumb_02_r thumb_03_r thumb_04_leaf_r thigh_l calf_l foot_l ball_l ball_leaf_l thigh_r calf_r foot_r ball_r ball_leaf_r
+VGROUPS root pelvis spine_01 spine_02 spine_03 neck_01 Head clavicle_l upperarm_l lowerarm_l hand_l index_01_l index_02_l index_03_l index_04_leaf_l middle_01_l middle_02_l middle_03_l middle_04_leaf_l pinky_01_l pinky_02_l pinky_03_l pinky_04_leaf_l ring_01_l ring_02_l ring_03_l ring_04_leaf_l thumb_01_l thumb_02_l thumb_03_l thumb_04_leaf_l clavicle_r upperarm_r lowerarm_r hand_r index_01_r index_02_r index_03_r index_04_leaf_r middle_01_r middle_02_r middle_03_r middle_04_leaf_r pinky_01_r pinky_02_r pinky_03_r pinky_04_leaf_r ring_01_r ring_02_r ring_03_r ring_04_leaf_r thumb_01_r thumb_02_r thumb_03_r thumb_04_leaf_r thigh_l calf_l foot_l ball_l ball_leaf_l thigh_r calf_r foot_r ball_r ball_leaf_r cloth torso
+MESH Eyebrows.003 646 ['hair']
+MESH Eyes.003 556 ['eyes_expert']
+MESH SuperHero_Male.002 7281 ['skin', 'sweater', 'trousers', 'shoe']
+MESH Hair_SimpleParted.001 757 ['hair']
+MESH Icosphere.005 42 ['hair']
+CHARPROBE DONE
+
+Blender quit
