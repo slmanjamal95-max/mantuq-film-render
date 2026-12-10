@@ -1,0 +1,1425 @@
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+BUILT beat 0 objects 33 text planes 0 seconds 0.4
+FRAME 0 seconds 2.7
+FRAME 1 seconds 2.7
+FRAME 2 seconds 2.8
+FRAME 3 seconds 3.1
+FRAME 4 seconds 3.3
+FRAME 5 seconds 2.8
+FRAME 6 seconds 2.8
+FRAME 7 seconds 2.8
+FRAME 8 seconds 2.7
+FRAME 9 seconds 2.7
+FRAME 10 seconds 2.8
+FRAME 11 seconds 2.8
+FRAME 12 seconds 2.8
+FRAME 13 seconds 2.8
+FRAME 14 seconds 2.7
+FRAME 15 seconds 2.8
+FRAME 16 seconds 2.7
+FRAME 17 seconds 2.8
+FRAME 18 seconds 2.7
+FRAME 19 seconds 2.8
+FRAME 20 seconds 2.8
+FRAME 21 seconds 2.7
+FRAME 22 seconds 2.7
+RENDERED 23 frames, total seconds 64.7
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+BUILT beat 0 objects 33 text planes 0 seconds 0.5
+FRAME 23 seconds 3.4
+FRAME 24 seconds 3.9
+FRAME 25 seconds 4.0
+FRAME 26 seconds 3.5
+FRAME 27 seconds 3.5
+FRAME 28 seconds 3.5
+FRAME 29 seconds 3.5
+FRAME 30 seconds 3.5
+FRAME 31 seconds 3.5
+FRAME 32 seconds 3.5
+FRAME 33 seconds 3.5
+FRAME 34 seconds 3.5
+FRAME 35 seconds 3.5
+FRAME 36 seconds 3.5
+FRAME 37 seconds 3.5
+FRAME 38 seconds 3.5
+FRAME 39 seconds 3.5
+FRAME 40 seconds 3.5
+FRAME 41 seconds 3.5
+FRAME 42 seconds 3.5
+FRAME 43 seconds 3.5
+FRAME 44 seconds 3.5
+FRAME 45 seconds 3.5
+RENDERED 23 frames, total seconds 81.8
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+BUILT beat 0 objects 33 text planes 0 seconds 0.5
+FRAME 46 seconds 4.0
+FRAME 47 seconds 3.9
+FRAME 48 seconds 3.5
+FRAME 49 seconds 3.5
+FRAME 50 seconds 3.5
+FRAME 51 seconds 3.5
+FRAME 52 seconds 3.5
+FRAME 53 seconds 3.5
+FRAME 54 seconds 3.5
+FRAME 55 seconds 3.6
+FRAME 56 seconds 3.5
+FRAME 57 seconds 3.5
+FRAME 58 seconds 3.5
+FRAME 59 seconds 3.5
+FRAME 60 seconds 3.5
+FRAME 61 seconds 3.5
+FRAME 62 seconds 3.5
+FRAME 63 seconds 3.5
+FRAME 64 seconds 3.5
+FRAME 65 seconds 3.5
+FRAME 66 seconds 3.5
+FRAME 67 seconds 3.5
+FRAME 68 seconds 3.5
+RENDERED 23 frames, total seconds 82.0
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+BUILT beat 0 objects 33 text planes 0 seconds 0.6
+FRAME 69 seconds 4.8
+FRAME 70 seconds 5.5
+FRAME 71 seconds 4.6
+FRAME 72 seconds 4.5
+FRAME 73 seconds 4.9
+FRAME 74 seconds 4.6
+FRAME 75 seconds 4.5
+FRAME 76 seconds 4.5
+FRAME 77 seconds 4.5
+FRAME 78 seconds 4.5
+FRAME 79 seconds 4.5
+FRAME 80 seconds 4.5
+FRAME 81 seconds 4.5
+FRAME 82 seconds 4.5
+FRAME 83 seconds 4.5
+FRAME 84 seconds 4.5
+FRAME 85 seconds 4.5
+FRAME 86 seconds 4.8
+FRAME 87 seconds 4.5
+FRAME 88 seconds 4.5
+FRAME 89 seconds 4.5
+RENDERED 21 frames, total seconds 97.7
+BUILT beat 1 objects 77 text planes 0 seconds 0.2
+Error: strokes set empty
+FRAME 90 seconds 2.3
+Error: strokes set empty
+FRAME 91 seconds 2.3
+Error: strokes set empty
+FRAME 92 seconds 2.8
+Error: strokes set empty
+FRAME 93 seconds 2.9
+Error: strokes set empty
+FRAME 94 seconds 2.3
+Error: strokes set empty
+FRAME 95 seconds 2.3
+Error: strokes set empty
+FRAME 96 seconds 2.3
+Error: strokes set empty
+FRAME 97 seconds 2.4
+Error: strokes set empty
+FRAME 98 seconds 2.4
+FRAME 99 seconds 3.1
+FRAME 100 seconds 3.2
+FRAME 101 seconds 3.4
+FRAME 102 seconds 3.5
+FRAME 103 seconds 3.5
+FRAME 104 seconds 2.9
+FRAME 105 seconds 2.9
+FRAME 106 seconds 2.9
+FRAME 107 seconds 2.9
+FRAME 108 seconds 3.0
+FRAME 109 seconds 2.9
+RENDERED 20 frames, total seconds 56.5
+BUILT beat 1 objects 77 text planes 0 seconds 0.2
+FRAME 110 seconds 3.7
+FRAME 111 seconds 4.0
+FRAME 112 seconds 4.2
+FRAME 113 seconds 3.6
+FRAME 114 seconds 3.5
+FRAME 115 seconds 3.5
+FRAME 116 seconds 3.5
+FRAME 117 seconds 3.5
+FRAME 118 seconds 3.5
+FRAME 119 seconds 3.3
+FRAME 120 seconds 3.4
+FRAME 121 seconds 3.4
+FRAME 122 seconds 3.4
+FRAME 123 seconds 3.4
+FRAME 124 seconds 3.4
+FRAME 125 seconds 3.5
+FRAME 126 seconds 3.5
+FRAME 127 seconds 3.3
+FRAME 128 seconds 3.4
+FRAME 129 seconds 3.3
+RENDERED 20 frames, total seconds 70.3
+BUILT beat 1 objects 77 text planes 0 seconds 0.2
+FRAME 130 seconds 3.5
+FRAME 131 seconds 3.9
+FRAME 132 seconds 4.2
+FRAME 133 seconds 3.4
+FRAME 134 seconds 3.5
+FRAME 135 seconds 3.4
+FRAME 136 seconds 3.5
+FRAME 137 seconds 3.4
+FRAME 138 seconds 3.5
+FRAME 139 seconds 3.4
+FRAME 140 seconds 3.5
+FRAME 141 seconds 3.5
+FRAME 142 seconds 3.6
+FRAME 143 seconds 3.5
+FRAME 144 seconds 3.5
+FRAME 145 seconds 3.5
+FRAME 146 seconds 3.5
+FRAME 147 seconds 3.5
+FRAME 148 seconds 3.5
+FRAME 149 seconds 3.5
+RENDERED 20 frames, total seconds 70.9
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 2 objects 32 text planes 4 seconds 0.7
+FRAME 150 seconds 4.4 letters 0 covered 0
+FRAME 151 seconds 5.0 letters 0 covered 0
+FRAME 152 seconds 4.4 letters 0 covered 0
+FRAME 153 seconds 4.4 letters 4226 covered 0
+FRAME 154 seconds 4.4 letters 4247 covered 0
+FRAME 155 seconds 4.4 letters 4253 covered 0
+FRAME 156 seconds 4.4 letters 4221 covered 0
+FRAME 157 seconds 4.4 letters 4218 covered 0
+FRAME 158 seconds 4.4 letters 6808 covered 0
+FRAME 159 seconds 4.4 letters 6862 covered 0
+FRAME 160 seconds 4.4 letters 6917 covered 0
+FRAME 161 seconds 4.4 letters 6800 covered 0
+FRAME 162 seconds 4.4 letters 6757 covered 0
+FRAME 163 seconds 4.4 letters 6833 covered 0
+FRAME 164 seconds 4.4 letters 6881 covered 0
+FRAME 165 seconds 4.4 letters 9826 covered 0
+FRAME 166 seconds 4.4 letters 9812 covered 0
+FRAME 167 seconds 4.4 letters 9855 covered 0
+FRAME 168 seconds 4.4 letters 9803 covered 0
+FRAME 169 seconds 4.4 letters 9730 covered 0
+FRAME 170 seconds 4.4 letters 9890 covered 0
+FRAME 171 seconds 4.4 letters 9887 covered 0
+FRAME 172 seconds 4.4 letters 9960 covered 0
+RENDERED 23 frames, total seconds 102.3
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 2 objects 32 text planes 4 seconds 0.7
+FRAME 173 seconds 4.3 letters 12913 covered 0
+FRAME 174 seconds 4.8 letters 12911 covered 0
+FRAME 175 seconds 4.8 letters 12808 covered 0
+FRAME 176 seconds 4.4 letters 12895 covered 0
+FRAME 177 seconds 4.4 letters 13021 covered 0
+FRAME 178 seconds 4.4 letters 13046 covered 0
+FRAME 179 seconds 4.4 letters 12990 covered 0
+FRAME 180 seconds 4.4 letters 13581 covered 0
+FRAME 181 seconds 4.4 letters 13839 covered 0
+FRAME 182 seconds 4.4 letters 13793 covered 0
+FRAME 183 seconds 4.4 letters 13731 covered 0
+FRAME 184 seconds 4.4 letters 13825 covered 0
+FRAME 185 seconds 4.4 letters 13915 covered 0
+FRAME 186 seconds 4.4 letters 13912 covered 0
+FRAME 187 seconds 4.4 letters 13855 covered 0
+FRAME 188 seconds 4.5 letters 14083 covered 0
+FRAME 189 seconds 4.4 letters 14132 covered 0
+FRAME 190 seconds 4.4 letters 14040 covered 0
+FRAME 191 seconds 4.4 letters 14083 covered 0
+FRAME 192 seconds 4.4 letters 14304 covered 0
+FRAME 193 seconds 4.4 letters 14154 covered 0
+FRAME 194 seconds 4.5 letters 14267 covered 0
+FRAME 195 seconds 4.4 letters 14324 covered 0
+RENDERED 23 frames, total seconds 103.0
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 2 objects 32 text planes 4 seconds 0.7
+FRAME 196 seconds 5.3 letters 15107 covered 0
+FRAME 197 seconds 4.5 letters 14930 covered 0
+FRAME 198 seconds 4.5 letters 15026 covered 0
+FRAME 199 seconds 4.5 letters 15183 covered 0
+FRAME 200 seconds 4.6 letters 15311 covered 0
+FRAME 201 seconds 4.6 letters 15181 covered 0
+FRAME 202 seconds 4.6 letters 15276 covered 0
+FRAME 203 seconds 4.5 letters 15209 covered 0
+FRAME 204 seconds 4.6 letters 15567 covered 0
+FRAME 205 seconds 4.6 letters 15366 covered 0
+FRAME 206 seconds 4.6 letters 15448 covered 0
+FRAME 207 seconds 4.6 letters 15435 covered 0
+FRAME 208 seconds 4.6 letters 15664 covered 0
+FRAME 209 seconds 4.6 letters 15550 covered 0
+FRAME 210 seconds 4.6 letters 15562 covered 0
+FRAME 211 seconds 4.6 letters 16347 covered 0
+FRAME 212 seconds 4.6 letters 16579 covered 0
+FRAME 213 seconds 4.6 letters 16371 covered 0
+FRAME 214 seconds 4.7 letters 16389 covered 0
+FRAME 215 seconds 4.6 letters 16476 covered 0
+FRAME 216 seconds 4.6 letters 16665 covered 0
+FRAME 217 seconds 4.6 letters 16776 covered 0
+FRAME 218 seconds 4.7 letters 16540 covered 0
+RENDERED 23 frames, total seconds 107.2
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 2 objects 32 text planes 4 seconds 0.9
+FRAME 219 seconds 7.0 letters 16586 covered 0
+FRAME 220 seconds 6.2 letters 16598 covered 0
+FRAME 221 seconds 6.1 letters 16963 covered 0
+FRAME 222 seconds 6.1 letters 16759 covered 0
+FRAME 223 seconds 6.1 letters 16993 covered 0
+FRAME 224 seconds 6.1 letters 16754 covered 0
+FRAME 225 seconds 6.1 letters 16803 covered 0
+FRAME 226 seconds 6.1 letters 16729 covered 0
+FRAME 227 seconds 6.1 letters 17125 covered 0
+FRAME 228 seconds 6.3 letters 17074 covered 0
+FRAME 229 seconds 6.1 letters 17093 covered 0
+FRAME 230 seconds 6.2 letters 17154 covered 0
+FRAME 231 seconds 6.1 letters 16895 covered 0
+FRAME 232 seconds 6.2 letters 16737 covered 0
+FRAME 233 seconds 6.1 letters 16956 covered 0
+FRAME 234 seconds 6.1 letters 17072 covered 0
+FRAME 235 seconds 6.1 letters 17139 covered 0
+FRAME 236 seconds 6.1 letters 17006 covered 0
+FRAME 237 seconds 6.2 letters 16963 covered 0
+FRAME 238 seconds 6.5 letters 16939 covered 0
+FRAME 239 seconds 6.2 letters 16938 covered 0
+RENDERED 21 frames, total seconds 131.2
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 3 objects 71 text planes 0 seconds 0.8
+FRAME 240 seconds 4.6
+FRAME 241 seconds 3.9
+FRAME 242 seconds 3.9
+FRAME 243 seconds 3.9
+FRAME 244 seconds 3.9
+FRAME 245 seconds 3.9
+FRAME 246 seconds 3.9
+FRAME 247 seconds 3.9
+FRAME 248 seconds 3.9
+FRAME 249 seconds 3.8
+FRAME 250 seconds 3.9
+FRAME 251 seconds 3.9
+FRAME 252 seconds 3.9
+FRAME 253 seconds 3.9
+FRAME 254 seconds 3.9
+FRAME 255 seconds 3.9
+FRAME 256 seconds 3.9
+FRAME 257 seconds 3.9
+FRAME 258 seconds 3.9
+FRAME 259 seconds 3.9
+FRAME 260 seconds 3.9
+FRAME 261 seconds 3.9
+FRAME 262 seconds 3.9
+FRAME 263 seconds 3.9
+FRAME 264 seconds 3.9
+FRAME 265 seconds 3.9
+FRAME 266 seconds 3.9
+RENDERED 27 frames, total seconds 106.4
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 3 objects 71 text planes 0 seconds 1.0
+FRAME 267 seconds 6.2
+FRAME 268 seconds 5.6
+FRAME 269 seconds 5.2
+FRAME 270 seconds 5.2
+FRAME 271 seconds 5.2
+FRAME 272 seconds 5.1
+FRAME 273 seconds 5.2
+FRAME 274 seconds 5.1
+FRAME 275 seconds 5.1
+FRAME 276 seconds 4.9
+FRAME 277 seconds 5.0
+FRAME 278 seconds 5.1
+FRAME 279 seconds 5.0
+FRAME 280 seconds 5.0
+FRAME 281 seconds 5.0
+FRAME 282 seconds 5.0
+FRAME 283 seconds 5.0
+FRAME 284 seconds 5.0
+FRAME 285 seconds 5.0
+FRAME 286 seconds 5.0
+FRAME 287 seconds 5.0
+FRAME 288 seconds 5.0
+FRAME 289 seconds 5.0
+FRAME 290 seconds 5.1
+FRAME 291 seconds 5.0
+FRAME 292 seconds 5.0
+FRAME 293 seconds 5.0
+RENDERED 27 frames, total seconds 138.6
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 3 objects 71 text planes 0 seconds 0.8
+FRAME 294 seconds 4.8
+FRAME 295 seconds 4.1
+FRAME 296 seconds 4.0
+FRAME 297 seconds 4.0
+FRAME 298 seconds 4.0
+FRAME 299 seconds 4.0
+FRAME 300 seconds 4.0
+FRAME 301 seconds 4.0
+FRAME 302 seconds 4.0
+FRAME 303 seconds 4.0
+FRAME 304 seconds 4.0
+FRAME 305 seconds 4.0
+FRAME 306 seconds 4.0
+FRAME 307 seconds 4.0
+FRAME 308 seconds 3.9
+FRAME 309 seconds 3.9
+FRAME 310 seconds 4.1
+FRAME 311 seconds 4.2
+FRAME 312 seconds 4.0
+FRAME 313 seconds 4.0
+FRAME 314 seconds 4.0
+FRAME 315 seconds 3.9
+FRAME 316 seconds 4.0
+FRAME 317 seconds 3.9
+FRAME 318 seconds 4.0
+FRAME 319 seconds 4.0
+FRAME 320 seconds 3.9
+RENDERED 27 frames, total seconds 109.2
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 3 objects 71 text planes 0 seconds 0.8
+FRAME 321 seconds 3.7
+FRAME 322 seconds 4.0
+FRAME 323 seconds 4.3
+FRAME 324 seconds 3.8
+FRAME 325 seconds 3.8
+FRAME 326 seconds 3.8
+FRAME 327 seconds 3.8
+FRAME 328 seconds 3.8
+FRAME 329 seconds 3.8
+FRAME 330 seconds 3.8
+FRAME 331 seconds 3.8
+FRAME 332 seconds 3.9
+FRAME 333 seconds 3.8
+FRAME 334 seconds 3.8
+FRAME 335 seconds 3.8
+FRAME 336 seconds 3.8
+FRAME 337 seconds 3.8
+FRAME 338 seconds 3.9
+FRAME 339 seconds 3.8
+FRAME 340 seconds 3.8
+FRAME 341 seconds 3.8
+FRAME 342 seconds 3.8
+FRAME 343 seconds 3.8
+FRAME 344 seconds 3.8
+RENDERED 24 frames, total seconds 92.9
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 4 objects 76 text planes 5 seconds 1.1
+FRAME 345 seconds 7.6 letters 4791 covered 0
+FRAME 346 seconds 6.4 letters 4787 covered 0
+FRAME 347 seconds 6.7 letters 4788 covered 0
+FRAME 348 seconds 6.4 letters 4795 covered 0
+FRAME 349 seconds 6.5 letters 4788 covered 0
+FRAME 350 seconds 6.4 letters 4791 covered 0
+FRAME 351 seconds 6.4 letters 4799 covered 0
+FRAME 352 seconds 6.5 letters 4761 covered 0
+FRAME 353 seconds 6.5 letters 4756 covered 0
+FRAME 354 seconds 6.5 letters 9807 covered 0
+FRAME 355 seconds 6.6 letters 11270 covered 0
+FRAME 356 seconds 6.5 letters 11216 covered 0
+FRAME 357 seconds 6.8 letters 11250 covered 0
+FRAME 358 seconds 6.6 letters 11211 covered 0
+FRAME 359 seconds 6.6 letters 11238 covered 0
+FRAME 360 seconds 6.5 letters 11290 covered 0
+FRAME 361 seconds 6.6 letters 18044 covered 0
+FRAME 362 seconds 6.7 letters 17719 covered 0
+FRAME 363 seconds 6.6 letters 18042 covered 0
+FRAME 364 seconds 6.6 letters 18206 covered 0
+FRAME 365 seconds 6.7 letters 18426 covered 0
+FRAME 366 seconds 6.9 letters 18127 covered 0
+FRAME 367 seconds 6.7 letters 18335 covered 0
+FRAME 368 seconds 6.8 letters 18232 covered 0
+FRAME 369 seconds 6.7 letters 24073 covered 0
+FRAME 370 seconds 6.8 letters 24528 covered 0
+FRAME 371 seconds 6.8 letters 24076 covered 0
+RENDERED 27 frames, total seconds 180.6
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 4 objects 76 text planes 5 seconds 0.8
+FRAME 372 seconds 4.7 letters 24247 covered 0
+FRAME 373 seconds 5.0 letters 24266 covered 0
+FRAME 374 seconds 5.2 letters 24451 covered 0
+FRAME 375 seconds 4.7 letters 24709 covered 0
+FRAME 376 seconds 4.8 letters 31016 covered 0
+FRAME 377 seconds 4.8 letters 31104 covered 0
+FRAME 378 seconds 4.8 letters 31397 covered 0
+FRAME 379 seconds 4.8 letters 29880 covered 0
+FRAME 380 seconds 4.8 letters 30630 covered 0
+FRAME 381 seconds 4.8 letters 30554 covered 0
+FRAME 382 seconds 4.8 letters 31668 covered 0
+FRAME 383 seconds 4.8 letters 31516 covered 0
+FRAME 384 seconds 4.8 letters 31616 covered 0
+FRAME 385 seconds 4.8 letters 31588 covered 0
+FRAME 386 seconds 4.8 letters 31715 covered 0
+FRAME 387 seconds 4.8 letters 31742 covered 0
+FRAME 388 seconds 4.8 letters 31857 covered 0
+FRAME 389 seconds 4.8 letters 31785 covered 0
+FRAME 390 seconds 4.8 letters 31935 covered 0
+FRAME 391 seconds 4.8 letters 31975 covered 0
+FRAME 392 seconds 4.8 letters 32164 covered 0
+FRAME 393 seconds 4.8 letters 32301 covered 0
+FRAME 394 seconds 4.8 letters 32291 covered 0
+FRAME 395 seconds 4.8 letters 32372 covered 0
+FRAME 396 seconds 4.8 letters 32183 covered 0
+FRAME 397 seconds 4.8 letters 32344 covered 0
+FRAME 398 seconds 4.8 letters 32175 covered 0
+RENDERED 27 frames, total seconds 131.0
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 4 objects 76 text planes 5 seconds 1.0
+FRAME 399 seconds 7.6 letters 32566 covered 0
+FRAME 400 seconds 7.1 letters 32639 covered 0
+FRAME 401 seconds 7.1 letters 32793 covered 0
+FRAME 402 seconds 6.9 letters 32769 covered 0
+FRAME 403 seconds 6.9 letters 32732 covered 0
+FRAME 404 seconds 6.9 letters 32848 covered 0
+FRAME 405 seconds 6.9 letters 32986 covered 0
+FRAME 406 seconds 7.0 letters 32788 covered 0
+FRAME 407 seconds 7.0 letters 33072 covered 0
+FRAME 408 seconds 7.0 letters 33056 covered 0
+FRAME 409 seconds 6.9 letters 33208 covered 0
+FRAME 410 seconds 7.3 letters 33397 covered 0
+FRAME 411 seconds 6.9 letters 33394 covered 0
+FRAME 412 seconds 7.0 letters 33357 covered 0
+FRAME 413 seconds 7.0 letters 33426 covered 0
+FRAME 414 seconds 7.0 letters 33555 covered 0
+FRAME 415 seconds 7.0 letters 33673 covered 0
+FRAME 416 seconds 7.0 letters 33392 covered 0
+FRAME 417 seconds 7.0 letters 33673 covered 0
+FRAME 418 seconds 7.3 letters 33721 covered 0
+FRAME 419 seconds 7.0 letters 33649 covered 0
+FRAME 420 seconds 7.0 letters 34097 covered 0
+FRAME 421 seconds 7.0 letters 33816 covered 0
+FRAME 422 seconds 7.0 letters 33999 covered 0
+FRAME 423 seconds 7.0 letters 34161 covered 0
+FRAME 424 seconds 7.1 letters 34016 covered 0
+FRAME 425 seconds 7.0 letters 34051 covered 0
+RENDERED 27 frames, total seconds 190.8
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 4 objects 76 text planes 5 seconds 0.8
+FRAME 426 seconds 4.9 letters 34241 covered 0
+FRAME 427 seconds 5.0 letters 34553 covered 0
+FRAME 428 seconds 5.7 letters 34075 covered 0
+FRAME 429 seconds 4.9 letters 34283 covered 0
+FRAME 430 seconds 4.9 letters 34351 covered 0
+FRAME 431 seconds 4.9 letters 34450 covered 0
+FRAME 432 seconds 4.9 letters 34458 covered 0
+FRAME 433 seconds 4.9 letters 34314 covered 0
+FRAME 434 seconds 4.9 letters 34615 covered 0
+FRAME 435 seconds 4.9 letters 34616 covered 0
+FRAME 436 seconds 4.9 letters 34528 covered 0
+FRAME 437 seconds 4.9 letters 34608 covered 0
+FRAME 438 seconds 4.9 letters 34738 covered 0
+FRAME 439 seconds 4.9 letters 34801 covered 0
+FRAME 440 seconds 4.9 letters 34734 covered 0
+FRAME 441 seconds 4.9 letters 34587 covered 0
+FRAME 442 seconds 4.9 letters 34886 covered 0
+FRAME 443 seconds 4.9 letters 34906 covered 0
+FRAME 444 seconds 4.9 letters 34815 covered 0
+FRAME 445 seconds 4.9 letters 34801 covered 0
+FRAME 446 seconds 4.9 letters 35035 covered 0
+FRAME 447 seconds 4.9 letters 35138 covered 0
+FRAME 448 seconds 4.9 letters 35052 covered 0
+FRAME 449 seconds 5.0 letters 35026 covered 0
+RENDERED 24 frames, total seconds 119.7
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png' not found
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 5 objects 348 text planes 1 seconds 1.3
+FRAME 450 seconds 16.2 letters 5406 covered 0
+FRAME 451 seconds 15.3 letters 5406 covered 0
+FRAME 452 seconds 15.4 letters 5400 covered 0
+FRAME 453 seconds 15.2 letters 5374 covered 0
+FRAME 454 seconds 15.4 letters 5388 covered 0
+FRAME 455 seconds 15.3 letters 5397 covered 0
+FRAME 456 seconds 15.4 letters 5447 covered 0
+FRAME 457 seconds 15.4 letters 5453 covered 0
+FRAME 458 seconds 15.2 letters 5390 covered 0
+FRAME 459 seconds 14.7 letters 5532 covered 0
+FRAME 460 seconds 14.6 letters 5511 covered 0
+FRAME 461 seconds 14.5 letters 5576 covered 0
+FRAME 462 seconds 14.6 letters 5583 covered 0
+FRAME 463 seconds 15.0 letters 5604 covered 0
+FRAME 464 seconds 15.3 letters 5516 covered 0
+FRAME 465 seconds 14.6 letters 5564 covered 0
+FRAME 466 seconds 14.9 letters 5573 covered 0
+FRAME 467 seconds 15.2 letters 5662 covered 0
+FRAME 468 seconds 14.9 letters 5741 covered 0
+FRAME 469 seconds 14.7 letters 5745 covered 0
+FRAME 470 seconds 15.2 letters 5721 covered 0
+FRAME 471 seconds 14.7 letters 5822 covered 0
+FRAME 472 seconds 15.7 letters 5821 covered 0
+FRAME 473 seconds 14.9 letters 5901 covered 0
+FRAME 474 seconds 15.0 letters 5942 covered 0
+FRAME 475 seconds 14.9 letters 5977 covered 0
+FRAME 476 seconds 15.0 letters 6001 covered 0
+RENDERED 27 frames, total seconds 408.6
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png' not found
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 5 objects 348 text planes 1 seconds 0.8
+FRAME 477 seconds 9.0 letters 6051 covered 0
+FRAME 478 seconds 8.7 letters 6066 covered 0
+FRAME 479 seconds 8.9 letters 6180 covered 0
+FRAME 480 seconds 8.8 letters 6226 covered 0
+FRAME 481 seconds 8.8 letters 6236 covered 0
+FRAME 482 seconds 8.8 letters 6324 covered 0
+FRAME 483 seconds 8.6 letters 6383 covered 0
+FRAME 484 seconds 8.6 letters 6449 covered 0
+FRAME 485 seconds 8.6 letters 6493 covered 0
+FRAME 486 seconds 8.7 letters 6499 covered 0
+FRAME 487 seconds 8.8 letters 6623 covered 0
+FRAME 488 seconds 8.4 letters 6693 covered 0
+FRAME 489 seconds 8.9 letters 6814 covered 0
+FRAME 490 seconds 8.9 letters 6779 covered 0
+FRAME 491 seconds 8.9 letters 6980 covered 0
+FRAME 492 seconds 8.7 letters 7054 covered 0
+FRAME 493 seconds 8.6 letters 6987 covered 0
+FRAME 494 seconds 8.9 letters 7081 covered 0
+FRAME 495 seconds 9.0 letters 7220 covered 0
+FRAME 496 seconds 8.3 letters 7288 covered 0
+FRAME 497 seconds 8.7 letters 7429 covered 0
+FRAME 498 seconds 8.9 letters 7509 covered 0
+FRAME 499 seconds 8.9 letters 7571 covered 0
+FRAME 500 seconds 8.9 letters 7689 covered 0
+FRAME 501 seconds 9.0 letters 7709 covered 0
+FRAME 502 seconds 8.7 letters 7867 covered 0
+FRAME 503 seconds 9.0 letters 7849 covered 0
+RENDERED 27 frames, total seconds 237.9
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png' not found
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 5 objects 348 text planes 1 seconds 1.3
+FRAME 504 seconds 15.2 letters 8069 covered 0
+FRAME 505 seconds 14.3 letters 8060 covered 0
+FRAME 506 seconds 15.0 letters 8222 covered 0
+FRAME 507 seconds 14.4 letters 8306 covered 0
+FRAME 508 seconds 13.9 letters 8418 covered 0
+FRAME 509 seconds 13.7 letters 8485 covered 0
+FRAME 510 seconds 14.7 letters 8621 covered 0
+FRAME 511 seconds 14.8 letters 8749 covered 0
+FRAME 512 seconds 14.3 letters 8974 covered 0
+FRAME 513 seconds 14.7 letters 9020 covered 0
+FRAME 514 seconds 14.7 letters 9101 covered 0
+FRAME 515 seconds 14.7 letters 9232 covered 0
+FRAME 516 seconds 13.6 letters 9237 covered 0
+FRAME 517 seconds 13.7 letters 9419 covered 0
+FRAME 518 seconds 14.2 letters 9532 covered 0
+FRAME 519 seconds 14.6 letters 9680 covered 0
+FRAME 520 seconds 14.3 letters 9726 covered 0
+FRAME 521 seconds 14.4 letters 9863 covered 0
+FRAME 522 seconds 14.4 letters 10027 covered 0
+FRAME 523 seconds 13.3 letters 10128 covered 0
+FRAME 524 seconds 14.9 letters 10169 covered 0
+FRAME 525 seconds 13.9 letters 10350 covered 0
+FRAME 526 seconds 13.9 letters 10371 covered 0
+FRAME 527 seconds 14.4 letters 10566 covered 0
+FRAME 528 seconds 14.7 letters 10667 covered 0
+FRAME 529 seconds 14.3 letters 10806 covered 0
+FRAME 530 seconds 14.4 letters 10890 covered 0
+RENDERED 27 frames, total seconds 388.7
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png' not found
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+Error: Unable to pack file, source path '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png' not found
+BUILT beat 5 objects 348 text planes 1 seconds 1.0
+FRAME 531 seconds 10.9 letters 11043 covered 0
+FRAME 532 seconds 9.8 letters 11166 covered 0
+FRAME 533 seconds 10.3 letters 11237 covered 0
+FRAME 534 seconds 9.7 letters 11299 covered 0
+FRAME 535 seconds 9.9 letters 11509 covered 0
+FRAME 536 seconds 10.0 letters 11489 covered 0
+FRAME 537 seconds 10.0 letters 11688 covered 0
+FRAME 538 seconds 10.1 letters 11785 covered 0
+FRAME 539 seconds 10.0 letters 11798 covered 0
+FRAME 540 seconds 10.0 letters 11874 covered 0
+FRAME 541 seconds 9.9 letters 11901 covered 0
+FRAME 542 seconds 9.9 letters 12056 covered 0
+FRAME 543 seconds 9.8 letters 12154 covered 0
+FRAME 544 seconds 9.7 letters 12239 covered 0
+FRAME 545 seconds 9.7 letters 12270 covered 0
+FRAME 546 seconds 9.6 letters 12331 covered 0
+FRAME 547 seconds 9.7 letters 12410 covered 0
+FRAME 548 seconds 9.5 letters 12490 covered 0
+FRAME 549 seconds 9.5 letters 12566 covered 0
+FRAME 550 seconds 9.5 letters 12404 covered 0
+FRAME 551 seconds 9.6 letters 12552 covered 0
+FRAME 552 seconds 9.7 letters 12549 covered 0
+FRAME 553 seconds 9.6 letters 12566 covered 0
+FRAME 554 seconds 9.5 letters 12536 covered 0
+RENDERED 24 frames, total seconds 236.9
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+BUILT beat 6 objects 63 text planes 8 seconds 0.4
+FRAME 555 seconds 4.7 letters 7084 covered 0
+FRAME 556 seconds 4.9 letters 7141 covered 0
+FRAME 557 seconds 5.4 letters 7160 covered 0
+FRAME 558 seconds 4.7 letters 7205 covered 0
+FRAME 559 seconds 4.7 letters 7353 covered 0
+FRAME 560 seconds 4.7 letters 7449 covered 0
+FRAME 561 seconds 4.7 letters 7649 covered 0
+FRAME 562 seconds 4.8 letters 7825 covered 0
+FRAME 563 seconds 4.8 letters 8002 covered 0
+FRAME 564 seconds 4.8 letters 8180 covered 0
+FRAME 565 seconds 4.8 letters 8454 covered 0
+FRAME 566 seconds 4.8 letters 8688 covered 0
+FRAME 567 seconds 4.9 letters 8879 covered 0
+FRAME 568 seconds 4.9 letters 9027 covered 0
+FRAME 569 seconds 4.9 letters 9229 covered 0
+FRAME 570 seconds 4.9 letters 9361 covered 0
+FRAME 571 seconds 5.1 letters 9497 covered 0
+FRAME 572 seconds 5.1 letters 10096 covered 0
+FRAME 573 seconds 7.0 letters 26525 covered 0
+FRAME 574 seconds 6.9 letters 26602 covered 0
+FRAME 575 seconds 6.9 letters 26619 covered 0
+FRAME 576 seconds 6.6 letters 26630 covered 0
+FRAME 577 seconds 6.9 letters 26644 covered 0
+FRAME 578 seconds 6.9 letters 26622 covered 0
+RENDERED 24 frames, total seconds 129.1
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+BUILT beat 6 objects 63 text planes 8 seconds 0.5
+FRAME 579 seconds 10.4 letters 26599 covered 0
+FRAME 580 seconds 9.3 letters 26645 covered 0
+FRAME 581 seconds 9.3 letters 26747 covered 0
+FRAME 582 seconds 9.3 letters 26810 covered 0
+FRAME 583 seconds 9.3 letters 26754 covered 0
+FRAME 584 seconds 9.3 letters 26733 covered 0
+FRAME 585 seconds 9.0 letters 26746 covered 0
+FRAME 586 seconds 9.0 letters 26715 covered 0
+FRAME 587 seconds 9.0 letters 26748 covered 0
+FRAME 588 seconds 9.0 letters 26690 covered 0
+FRAME 589 seconds 9.0 letters 26542 covered 0
+FRAME 590 seconds 8.9 letters 26791 covered 0
+FRAME 591 seconds 9.0 letters 27914 covered 0
+FRAME 592 seconds 9.0 letters 28392 covered 0
+FRAME 593 seconds 8.9 letters 28425 covered 0
+FRAME 594 seconds 8.9 letters 28600 covered 0
+FRAME 595 seconds 8.9 letters 28540 covered 0
+FRAME 596 seconds 8.9 letters 28655 covered 0
+FRAME 597 seconds 8.9 letters 28631 covered 0
+FRAME 598 seconds 9.0 letters 28594 covered 0
+FRAME 599 seconds 8.9 letters 28750 covered 0
+FRAME 600 seconds 7.4 letters 29435 covered 0
+FRAME 601 seconds 7.4 letters 29474 covered 0
+FRAME 602 seconds 7.4 letters 29415 covered 0
+RENDERED 24 frames, total seconds 214.5
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+BUILT beat 6 objects 63 text planes 8 seconds 0.4
+FRAME 603 seconds 6.2 letters 29441 covered 0
+FRAME 604 seconds 7.1 letters 29631 covered 0
+FRAME 605 seconds 6.5 letters 29648 covered 0
+FRAME 606 seconds 6.1 letters 29628 covered 0
+FRAME 607 seconds 6.0 letters 29773 covered 0
+FRAME 608 seconds 6.1 letters 29746 covered 0
+FRAME 609 seconds 6.1 letters 31209 covered 0
+FRAME 610 seconds 6.1 letters 31317 covered 0
+FRAME 611 seconds 6.0 letters 31595 covered 0
+FRAME 612 seconds 5.9 letters 31715 covered 0
+FRAME 613 seconds 5.9 letters 31638 covered 0
+FRAME 614 seconds 5.9 letters 31747 covered 0
+FRAME 615 seconds 6.0 letters 31825 covered 0
+FRAME 616 seconds 6.0 letters 31868 covered 0
+FRAME 617 seconds 6.0 letters 32027 covered 0
+FRAME 618 seconds 6.0 letters 32149 covered 0
+FRAME 619 seconds 6.0 letters 32097 covered 0
+FRAME 620 seconds 6.3 letters 32236 covered 0
+FRAME 621 seconds 6.2 letters 32262 covered 0
+FRAME 622 seconds 6.2 letters 32349 covered 0
+FRAME 623 seconds 6.2 letters 32533 covered 0
+FRAME 624 seconds 6.2 letters 32390 covered 0
+FRAME 625 seconds 6.3 letters 32618 covered 0
+FRAME 626 seconds 6.3 letters 32671 covered 0
+RENDERED 24 frames, total seconds 147.9
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+BUILT beat 6 objects 63 text planes 8 seconds 0.4
+FRAME 627 seconds 6.3 letters 32728 covered 0
+FRAME 628 seconds 7.0 letters 32813 covered 0
+FRAME 629 seconds 6.0 letters 32860 covered 0
+FRAME 630 seconds 6.0 letters 32952 covered 0
+FRAME 631 seconds 6.0 letters 32935 covered 0
+FRAME 632 seconds 6.1 letters 33036 covered 0
+FRAME 633 seconds 6.0 letters 34134 covered 0
+FRAME 634 seconds 6.0 letters 34181 covered 0
+FRAME 635 seconds 5.9 letters 34343 covered 0
+FRAME 636 seconds 6.0 letters 34180 covered 0
+FRAME 637 seconds 6.1 letters 34412 covered 0
+FRAME 638 seconds 6.0 letters 34410 covered 0
+FRAME 639 seconds 5.9 letters 34658 covered 0
+FRAME 640 seconds 4.7 letters 31138 covered 0
+FRAME 641 seconds 4.7 letters 31229 covered 0
+FRAME 642 seconds 4.7 letters 31493 covered 0
+FRAME 643 seconds 4.7 letters 31118 covered 0
+FRAME 644 seconds 4.7 letters 31335 covered 0
+FRAME 645 seconds 4.6 letters 31592 covered 0
+FRAME 646 seconds 4.7 letters 31389 covered 0
+FRAME 647 seconds 4.7 letters 31521 covered 0
+FRAME 648 seconds 4.7 letters 31664 covered 0
+FRAME 649 seconds 4.7 letters 31894 covered 0
+FRAME 650 seconds 4.7 letters 31769 covered 0
+RENDERED 24 frames, total seconds 131.2
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+BUILT beat 6 objects 63 text planes 8 seconds 0.4
+FRAME 651 seconds 4.9 letters 31889 covered 0
+FRAME 652 seconds 5.3 letters 31806 covered 0
+FRAME 653 seconds 4.7 letters 31880 covered 0
+FRAME 654 seconds 4.7 letters 31979 covered 0
+FRAME 655 seconds 4.7 letters 32028 covered 0
+FRAME 656 seconds 4.7 letters 32197 covered 0
+FRAME 657 seconds 4.7 letters 32233 covered 0
+FRAME 658 seconds 4.7 letters 32270 covered 0
+FRAME 659 seconds 4.7 letters 32214 covered 0
+FRAME 660 seconds 4.7 letters 32121 covered 0
+FRAME 661 seconds 4.7 letters 34408 covered 0
+FRAME 662 seconds 4.7 letters 34423 covered 0
+FRAME 663 seconds 4.7 letters 34575 covered 0
+FRAME 664 seconds 4.7 letters 34586 covered 0
+FRAME 665 seconds 4.7 letters 34697 covered 0
+FRAME 666 seconds 4.7 letters 34865 covered 0
+FRAME 667 seconds 4.7 letters 34863 covered 0
+FRAME 668 seconds 4.7 letters 34737 covered 0
+FRAME 669 seconds 4.7 letters 34702 covered 0
+FRAME 670 seconds 4.7 letters 34740 covered 0
+FRAME 671 seconds 4.7 letters 34800 covered 0
+FRAME 672 seconds 4.7 letters 34808 covered 0
+FRAME 673 seconds 4.7 letters 34812 covered 0
+FRAME 674 seconds 4.7 letters 34845 covered 0
+RENDERED 24 frames, total seconds 114.0
+BUILT beat 7 objects 20 text planes 5 seconds 0.1
+FRAME 675 seconds 4.3 letters 0 covered 0
+FRAME 676 seconds 4.1 letters 0 covered 0
+FRAME 677 seconds 4.5 letters 0 covered 0
+FRAME 678 seconds 4.9 letters 0 covered 0
+FRAME 679 seconds 4.1 letters 0 covered 0
+FRAME 680 seconds 4.3 letters 0 covered 0
+FRAME 681 seconds 4.1 letters 0 covered 0
+FRAME 682 seconds 4.1 letters 0 covered 0
+FRAME 683 seconds 4.1 letters 0 covered 0
+FRAME 684 seconds 4.0 letters 0 covered 0
+FRAME 685 seconds 4.1 letters 0 covered 0
+FRAME 686 seconds 4.1 letters 0 covered 0
+FRAME 687 seconds 4.1 letters 0 covered 0
+FRAME 688 seconds 4.1 letters 0 covered 0
+FRAME 689 seconds 4.1 letters 0 covered 0
+FRAME 690 seconds 4.1 letters 0 covered 0
+FRAME 691 seconds 4.1 letters 0 covered 0
+FRAME 692 seconds 4.1 letters 0 covered 0
+FRAME 693 seconds 4.1 letters 2135 covered 0
+FRAME 694 seconds 4.1 letters 2161 covered 0
+FRAME 695 seconds 4.4 letters 2141 covered 0
+FRAME 696 seconds 4.1 letters 2142 covered 0
+FRAME 697 seconds 4.1 letters 2102 covered 0
+FRAME 698 seconds 4.1 letters 2100 covered 0
+RENDERED 24 frames, total seconds 100.1
+BUILT beat 7 objects 20 text planes 5 seconds 0.1
+FRAME 699 seconds 4.6 letters 2143 covered 0
+FRAME 700 seconds 4.9 letters 2686 covered 0
+FRAME 701 seconds 4.2 letters 3470 covered 0
+FRAME 702 seconds 4.2 letters 4258 covered 0
+FRAME 703 seconds 4.1 letters 5001 covered 0
+FRAME 704 seconds 4.2 letters 5682 covered 0
+FRAME 705 seconds 4.4 letters 6313 covered 0
+FRAME 706 seconds 4.2 letters 6975 covered 0
+FRAME 707 seconds 4.2 letters 7698 covered 0
+FRAME 708 seconds 4.2 letters 10560 covered 0
+FRAME 709 seconds 4.3 letters 11302 covered 0
+FRAME 710 seconds 4.3 letters 11892 covered 0
+FRAME 711 seconds 4.2 letters 12443 covered 0
+FRAME 712 seconds 4.3 letters 13199 covered 0
+FRAME 713 seconds 4.3 letters 13828 covered 0
+FRAME 714 seconds 4.3 letters 13772 covered 0
+FRAME 715 seconds 4.3 letters 13658 covered 0
+FRAME 716 seconds 4.3 letters 13749 covered 0
+FRAME 717 seconds 4.3 letters 13650 covered 0
+FRAME 718 seconds 4.3 letters 13717 covered 0
+FRAME 719 seconds 4.6 letters 13866 covered 0
+FRAME 720 seconds 4.3 letters 13944 covered 0
+FRAME 721 seconds 4.3 letters 13855 covered 0
+FRAME 722 seconds 4.3 letters 13974 covered 0
+RENDERED 24 frames, total seconds 103.7
+BUILT beat 7 objects 20 text planes 5 seconds 0.1
+FRAME 723 seconds 3.7 letters 15244 covered 0
+FRAME 724 seconds 3.7 letters 15287 covered 0
+FRAME 725 seconds 3.3 letters 15188 covered 0
+FRAME 726 seconds 3.3 letters 15099 covered 0
+FRAME 727 seconds 3.3 letters 15291 covered 0
+FRAME 728 seconds 3.2 letters 15417 covered 0
+FRAME 729 seconds 3.2 letters 15375 covered 0
+FRAME 730 seconds 3.2 letters 15278 covered 0
+FRAME 731 seconds 3.3 letters 15270 covered 0
+FRAME 732 seconds 3.2 letters 15260 covered 0
+FRAME 733 seconds 3.3 letters 15432 covered 0
+FRAME 734 seconds 3.2 letters 15638 covered 0
+FRAME 735 seconds 3.2 letters 15267 covered 0
+FRAME 736 seconds 3.3 letters 15247 covered 0
+FRAME 737 seconds 3.3 letters 15484 covered 0
+FRAME 738 seconds 3.3 letters 15559 covered 0
+FRAME 739 seconds 3.3 letters 15559 covered 0
+FRAME 740 seconds 3.3 letters 15573 covered 0
+FRAME 741 seconds 3.3 letters 15593 covered 0
+FRAME 742 seconds 3.3 letters 15739 covered 0
+FRAME 743 seconds 3.3 letters 15794 covered 0
+FRAME 744 seconds 3.3 letters 15654 covered 0
+FRAME 745 seconds 3.3 letters 15752 covered 0
+FRAME 746 seconds 3.3 letters 15716 covered 0
+RENDERED 24 frames, total seconds 79.3
+BUILT beat 7 objects 20 text planes 5 seconds 0.1
+FRAME 747 seconds 4.3 letters 15796 covered 0
+FRAME 748 seconds 5.4 letters 15970 covered 0
+FRAME 749 seconds 4.5 letters 15883 covered 0
+FRAME 750 seconds 4.6 letters 15802 covered 0
+FRAME 751 seconds 4.3 letters 15847 covered 0
+FRAME 752 seconds 4.3 letters 15925 covered 0
+FRAME 753 seconds 4.3 letters 18537 covered 0
+FRAME 754 seconds 4.3 letters 18571 covered 0
+FRAME 755 seconds 4.3 letters 18516 covered 0
+FRAME 756 seconds 4.3 letters 18626 covered 0
+FRAME 757 seconds 4.3 letters 18594 covered 0
+FRAME 758 seconds 4.3 letters 18542 covered 0
+FRAME 759 seconds 4.3 letters 18581 covered 0
+FRAME 760 seconds 4.3 letters 18801 covered 0
+FRAME 761 seconds 4.3 letters 18967 covered 0
+FRAME 762 seconds 4.3 letters 18989 covered 0
+FRAME 763 seconds 4.3 letters 18819 covered 0
+FRAME 764 seconds 4.6 letters 18840 covered 0
+FRAME 765 seconds 4.3 letters 18726 covered 0
+FRAME 766 seconds 4.3 letters 18888 covered 0
+FRAME 767 seconds 4.3 letters 19021 covered 0
+FRAME 768 seconds 4.3 letters 18891 covered 0
+FRAME 769 seconds 4.3 letters 18925 covered 0
+FRAME 770 seconds 4.3 letters 19016 covered 0
+RENDERED 24 frames, total seconds 105.2
+BUILT beat 7 objects 20 text planes 5 seconds 0.1
+FRAME 771 seconds 3.9 letters 19087 covered 0
+FRAME 772 seconds 3.7 letters 19221 covered 0
+FRAME 773 seconds 3.3 letters 19050 covered 0
+FRAME 774 seconds 3.3 letters 18993 covered 0
+FRAME 775 seconds 3.3 letters 19045 covered 0
+FRAME 776 seconds 3.3 letters 19087 covered 0
+FRAME 777 seconds 3.3 letters 19221 covered 0
+FRAME 778 seconds 3.3 letters 19127 covered 0
+FRAME 779 seconds 3.3 letters 19159 covered 0
+FRAME 780 seconds 3.3 letters 19145 covered 0
+FRAME 781 seconds 3.3 letters 19134 covered 0
+FRAME 782 seconds 3.3 letters 19191 covered 0
+FRAME 783 seconds 3.3 letters 19276 covered 0
+FRAME 784 seconds 3.3 letters 19228 covered 0
+FRAME 785 seconds 3.3 letters 19281 covered 0
+FRAME 786 seconds 3.3 letters 19267 covered 0
+FRAME 787 seconds 3.3 letters 19293 covered 0
+FRAME 788 seconds 3.4 letters 19301 covered 0
+FRAME 789 seconds 3.3 letters 19282 covered 0
+FRAME 790 seconds 3.3 letters 19237 covered 0
+FRAME 791 seconds 3.3 letters 19192 covered 0
+FRAME 792 seconds 3.3 letters 19208 covered 0
+FRAME 793 seconds 3.3 letters 19235 covered 0
+FRAME 794 seconds 3.3 letters 19255 covered 0
+RENDERED 24 frames, total seconds 80.2
+BUILT beat 8 objects 9 text planes 1 seconds 0.1
+FRAME 795 seconds 3.4 letters 0 covered 0
+FRAME 796 seconds 4.0 letters 0 covered 0
+FRAME 797 seconds 4.6 letters 0 covered 0
+FRAME 798 seconds 3.8 letters 9421 covered 0
+FRAME 799 seconds 3.8 letters 9584 covered 0
+FRAME 800 seconds 3.8 letters 9583 covered 0
+FRAME 801 seconds 3.8 letters 9588 covered 0
+FRAME 802 seconds 3.8 letters 9551 covered 0
+FRAME 803 seconds 3.8 letters 14468 covered 0
+FRAME 804 seconds 3.8 letters 14501 covered 0
+FRAME 805 seconds 3.8 letters 14513 covered 0
+FRAME 806 seconds 3.8 letters 14465 covered 0
+FRAME 807 seconds 3.7 letters 14510 covered 0
+FRAME 808 seconds 3.8 letters 14528 covered 0
+FRAME 809 seconds 3.8 letters 14513 covered 0
+FRAME 810 seconds 3.8 letters 17290 covered 0
+FRAME 811 seconds 3.8 letters 17382 covered 0
+FRAME 812 seconds 3.8 letters 17479 covered 0
+FRAME 813 seconds 3.8 letters 17474 covered 0
+FRAME 814 seconds 3.8 letters 17453 covered 0
+FRAME 815 seconds 3.8 letters 17676 covered 0
+FRAME 816 seconds 3.8 letters 17626 covered 0
+FRAME 817 seconds 3.8 letters 17403 covered 0
+RENDERED 23 frames, total seconds 87.7
+BUILT beat 8 objects 9 text planes 1 seconds 0.1
+FRAME 818 seconds 5.9 letters 21140 covered 0
+FRAME 819 seconds 5.6 letters 21115 covered 0
+FRAME 820 seconds 5.1 letters 21081 covered 0
+FRAME 821 seconds 5.1 letters 21131 covered 0
+FRAME 822 seconds 5.1 letters 21111 covered 0
+FRAME 823 seconds 5.1 letters 20978 covered 0
+FRAME 824 seconds 5.1 letters 21028 covered 0
+FRAME 825 seconds 5.4 letters 21934 covered 0
+FRAME 826 seconds 5.1 letters 21945 covered 0
+FRAME 827 seconds 5.1 letters 22117 covered 0
+FRAME 828 seconds 5.1 letters 22128 covered 0
+FRAME 829 seconds 5.1 letters 22086 covered 0
+FRAME 830 seconds 5.1 letters 21983 covered 0
+FRAME 831 seconds 5.1 letters 22023 covered 0
+FRAME 832 seconds 5.1 letters 22113 covered 0
+FRAME 833 seconds 5.1 letters 22071 covered 0
+FRAME 834 seconds 5.1 letters 22152 covered 0
+FRAME 835 seconds 5.1 letters 22111 covered 0
+FRAME 836 seconds 5.3 letters 22203 covered 0
+FRAME 837 seconds 5.2 letters 22317 covered 0
+FRAME 838 seconds 5.2 letters 22189 covered 0
+FRAME 839 seconds 5.1 letters 22283 covered 0
+FRAME 840 seconds 5.2 letters 22187 covered 0
+RENDERED 23 frames, total seconds 119.6
+BUILT beat 8 objects 9 text planes 1 seconds 0.1
+FRAME 841 seconds 4.2 letters 22239 covered 0
+FRAME 842 seconds 4.5 letters 22268 covered 0
+FRAME 843 seconds 3.9 letters 22355 covered 0
+FRAME 844 seconds 3.8 letters 22356 covered 0
+FRAME 845 seconds 3.8 letters 22407 covered 0
+FRAME 846 seconds 3.9 letters 22445 covered 0
+FRAME 847 seconds 3.9 letters 22433 covered 0
+FRAME 848 seconds 3.8 letters 22411 covered 0
+FRAME 849 seconds 3.9 letters 22341 covered 0
+FRAME 850 seconds 3.9 letters 22388 covered 0
+FRAME 851 seconds 3.9 letters 22409 covered 0
+FRAME 852 seconds 3.8 letters 22537 covered 0
+FRAME 853 seconds 3.9 letters 22397 covered 0
+FRAME 854 seconds 3.9 letters 22559 covered 0
+FRAME 855 seconds 3.9 letters 22584 covered 0
+FRAME 856 seconds 3.9 letters 22687 covered 0
+FRAME 857 seconds 3.9 letters 22656 covered 0
+FRAME 858 seconds 3.9 letters 22467 covered 0
+FRAME 859 seconds 3.9 letters 22597 covered 0
+FRAME 860 seconds 3.9 letters 22581 covered 0
+FRAME 861 seconds 3.9 letters 22432 covered 0
+FRAME 862 seconds 3.9 letters 22638 covered 0
+FRAME 863 seconds 3.8 letters 22814 covered 0
+RENDERED 23 frames, total seconds 90.0
+BUILT beat 8 objects 9 text planes 1 seconds 0.1
+FRAME 864 seconds 5.8 letters 22561 covered 0
+FRAME 865 seconds 5.9 letters 22750 covered 0
+FRAME 866 seconds 5.5 letters 22830 covered 0
+FRAME 867 seconds 5.2 letters 22720 covered 0
+FRAME 868 seconds 5.2 letters 22604 covered 0
+FRAME 869 seconds 5.2 letters 22696 covered 0
+FRAME 870 seconds 5.2 letters 22814 covered 0
+FRAME 871 seconds 5.2 letters 22733 covered 0
+FRAME 872 seconds 5.2 letters 22714 covered 0
+FRAME 873 seconds 5.2 letters 22629 covered 0
+FRAME 874 seconds 5.2 letters 22695 covered 0
+FRAME 875 seconds 5.2 letters 22791 covered 0
+FRAME 876 seconds 5.3 letters 22746 covered 0
+FRAME 877 seconds 5.4 letters 22733 covered 0
+FRAME 878 seconds 5.2 letters 22798 covered 0
+FRAME 879 seconds 5.2 letters 22771 covered 0
+FRAME 880 seconds 5.2 letters 22709 covered 0
+FRAME 881 seconds 5.2 letters 22719 covered 0
+FRAME 882 seconds 5.2 letters 22728 covered 0
+FRAME 883 seconds 5.2 letters 22764 covered 0
+FRAME 884 seconds 5.2 letters 22773 covered 0
+RENDERED 21 frames, total seconds 111.4
+BUILT beat 9 objects 24 text planes 5 seconds 0.2
+FRAME 885 seconds 5.6 letters 0 covered 0
+FRAME 886 seconds 6.1 letters 0 covered 0
+FRAME 887 seconds 5.1 letters 0 covered 0
+FRAME 888 seconds 5.1 letters 0 covered 0
+FRAME 889 seconds 5.2 letters 0 covered 0
+FRAME 890 seconds 5.2 letters 0 covered 0
+FRAME 891 seconds 5.2 letters 0 covered 0
+FRAME 892 seconds 5.2 letters 0 covered 0
+FRAME 893 seconds 5.2 letters 2717 covered 0
+FRAME 894 seconds 5.1 letters 2747 covered 0
+FRAME 895 seconds 5.4 letters 2769 covered 0
+FRAME 896 seconds 5.1 letters 2685 covered 0
+FRAME 897 seconds 5.2 letters 2691 covered 0
+FRAME 898 seconds 5.2 letters 2742 covered 0
+FRAME 899 seconds 5.2 letters 2658 covered 0
+FRAME 900 seconds 5.2 letters 2635 covered 0
+FRAME 901 seconds 5.2 letters 6227 covered 0
+FRAME 902 seconds 5.0 letters 6116 covered 0
+FRAME 903 seconds 5.0 letters 6001 covered 0
+FRAME 904 seconds 5.1 letters 6027 covered 0
+FRAME 905 seconds 5.1 letters 6034 covered 0
+FRAME 906 seconds 5.3 letters 5975 covered 0
+FRAME 907 seconds 5.1 letters 6023 covered 0
+FRAME 908 seconds 5.3 letters 10470 covered 0
+FRAME 909 seconds 5.0 letters 10494 covered 0
+RENDERED 25 frames, total seconds 130.6
+BUILT beat 9 objects 24 text planes 5 seconds 0.1
+FRAME 910 seconds 3.5 letters 10452 covered 0
+FRAME 911 seconds 3.5 letters 10334 covered 0
+FRAME 912 seconds 4.3 letters 10286 covered 0
+FRAME 913 seconds 3.7 letters 10261 covered 0
+FRAME 914 seconds 3.5 letters 10271 covered 0
+FRAME 915 seconds 3.5 letters 10201 covered 0
+FRAME 916 seconds 3.5 letters 12391 covered 0
+FRAME 917 seconds 3.4 letters 12335 covered 0
+FRAME 918 seconds 3.4 letters 12296 covered 0
+FRAME 919 seconds 3.4 letters 12269 covered 0
+FRAME 920 seconds 3.4 letters 12304 covered 0
+FRAME 921 seconds 3.4 letters 12146 covered 0
+FRAME 922 seconds 3.5 letters 12183 covered 0
+FRAME 923 seconds 3.5 letters 13575 covered 0
+FRAME 924 seconds 3.4 letters 13712 covered 0
+FRAME 925 seconds 3.4 letters 13749 covered 0
+FRAME 926 seconds 3.4 letters 13636 covered 0
+FRAME 927 seconds 3.4 letters 13606 covered 0
+FRAME 928 seconds 3.4 letters 13580 covered 0
+FRAME 929 seconds 3.4 letters 13674 covered 0
+FRAME 930 seconds 3.4 letters 13641 covered 0
+FRAME 931 seconds 3.4 letters 13582 covered 0
+FRAME 932 seconds 3.4 letters 13489 covered 0
+FRAME 933 seconds 3.4 letters 13551 covered 0
+FRAME 934 seconds 3.4 letters 13581 covered 0
+RENDERED 25 frames, total seconds 87.5
+BUILT beat 9 objects 24 text planes 5 seconds 0.1
+FRAME 935 seconds 3.7 letters 13516 covered 0
+FRAME 936 seconds 3.7 letters 13402 covered 0
+FRAME 937 seconds 4.6 letters 13686 covered 0
+FRAME 938 seconds 3.8 letters 13480 covered 0
+FRAME 939 seconds 3.7 letters 13523 covered 0
+FRAME 940 seconds 3.7 letters 13489 covered 0
+FRAME 941 seconds 3.7 letters 13609 covered 0
+FRAME 942 seconds 3.7 letters 13617 covered 0
+FRAME 943 seconds 3.7 letters 13547 covered 0
+FRAME 944 seconds 3.7 letters 13577 covered 0
+FRAME 945 seconds 3.7 letters 13439 covered 0
+FRAME 946 seconds 3.7 letters 13453 covered 0
+FRAME 947 seconds 3.7 letters 13431 covered 0
+FRAME 948 seconds 3.7 letters 13382 covered 0
+FRAME 949 seconds 3.7 letters 13532 covered 0
+FRAME 950 seconds 3.7 letters 13481 covered 0
+FRAME 951 seconds 3.7 letters 13418 covered 0
+FRAME 952 seconds 3.7 letters 13474 covered 0
+FRAME 953 seconds 3.7 letters 13397 covered 0
+FRAME 954 seconds 3.7 letters 13432 covered 0
+FRAME 955 seconds 3.7 letters 13419 covered 0
+FRAME 956 seconds 3.7 letters 13573 covered 0
+FRAME 957 seconds 3.7 letters 13423 covered 0
+FRAME 958 seconds 3.7 letters 13405 covered 0
+FRAME 959 seconds 3.7 letters 13510 covered 0
+RENDERED 25 frames, total seconds 93.7
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+BUILT beat 10 objects 61 text planes 0 seconds 0.4
+FRAME 960 seconds 4.7
+FRAME 961 seconds 5.4
+FRAME 962 seconds 5.9
+FRAME 963 seconds 4.8
+FRAME 964 seconds 4.8
+FRAME 965 seconds 4.8
+FRAME 966 seconds 4.8
+FRAME 967 seconds 4.8
+FRAME 968 seconds 4.8
+FRAME 969 seconds 4.8
+FRAME 970 seconds 4.8
+FRAME 971 seconds 4.8
+FRAME 972 seconds 4.8
+FRAME 973 seconds 4.8
+FRAME 974 seconds 5.1
+FRAME 975 seconds 4.8
+FRAME 976 seconds 4.8
+FRAME 977 seconds 4.8
+FRAME 978 seconds 4.8
+FRAME 979 seconds 4.8
+FRAME 980 seconds 4.8
+FRAME 981 seconds 4.8
+FRAME 982 seconds 4.8
+FRAME 983 seconds 4.8
+FRAME 984 seconds 4.8
+RENDERED 25 frames, total seconds 121.8
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+BUILT beat 10 objects 61 text planes 0 seconds 0.3
+FRAME 985 seconds 2.9
+FRAME 986 seconds 2.9
+FRAME 987 seconds 2.9
+FRAME 988 seconds 3.5
+FRAME 989 seconds 3.1
+FRAME 990 seconds 2.9
+FRAME 991 seconds 2.9
+FRAME 992 seconds 2.9
+FRAME 993 seconds 2.9
+FRAME 994 seconds 2.9
+FRAME 995 seconds 2.9
+FRAME 996 seconds 2.9
+FRAME 997 seconds 2.9
+FRAME 998 seconds 2.9
+FRAME 999 seconds 2.9
+FRAME 1000 seconds 2.9
+FRAME 1001 seconds 2.9
+FRAME 1002 seconds 2.9
+FRAME 1003 seconds 2.9
+FRAME 1004 seconds 2.9
+FRAME 1005 seconds 2.9
+FRAME 1006 seconds 2.9
+FRAME 1007 seconds 2.9
+FRAME 1008 seconds 2.9
+FRAME 1009 seconds 2.9
+RENDERED 25 frames, total seconds 73.7
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal_png.png': No such file or directory
+Error: Cannot read '/home/runner/work/mantuq-film-render/mantuq-film-render/kit/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal_png.png': No such file or directory
+BUILT beat 10 objects 61 text planes 0 seconds 0.3
+FRAME 1010 seconds 3.4
+FRAME 1011 seconds 3.6
+FRAME 1012 seconds 4.1
+FRAME 1013 seconds 3.4
+FRAME 1014 seconds 3.4
+FRAME 1015 seconds 3.4
+FRAME 1016 seconds 3.4
+FRAME 1017 seconds 3.4
+FRAME 1018 seconds 3.4
+FRAME 1019 seconds 3.4
+FRAME 1020 seconds 3.4
+FRAME 1021 seconds 3.4
+FRAME 1022 seconds 3.4
+FRAME 1023 seconds 3.4
+FRAME 1024 seconds 3.4
+FRAME 1025 seconds 3.4
+FRAME 1026 seconds 3.4
+FRAME 1027 seconds 3.4
+FRAME 1028 seconds 3.4
+FRAME 1029 seconds 3.4
+FRAME 1030 seconds 3.4
+FRAME 1031 seconds 3.3
+FRAME 1032 seconds 3.4
+FRAME 1033 seconds 3.4
+FRAME 1034 seconds 3.4
+RENDERED 25 frames, total seconds 85.7
+BUILT beat 11 objects 148 text planes 3 seconds 0.2
+FRAME 1035 seconds 3.2 letters 0 covered 0
+FRAME 1036 seconds 3.2 letters 0 covered 0
+FRAME 1037 seconds 3.3 letters 0 covered 0
+FRAME 1038 seconds 3.8 letters 0 covered 0
+FRAME 1039 seconds 3.3 letters 0 covered 0
+FRAME 1040 seconds 3.2 letters 0 covered 0
+FRAME 1041 seconds 3.1 letters 0 covered 0
+FRAME 1042 seconds 3.2 letters 0 covered 0
+FRAME 1043 seconds 3.1 letters 0 covered 0
+FRAME 1044 seconds 3.1 letters 0 covered 0
+FRAME 1045 seconds 3.1 letters 0 covered 0
+FRAME 1046 seconds 3.1 letters 0 covered 0
+FRAME 1047 seconds 3.1 letters 0 covered 0
+FRAME 1048 seconds 3.1 letters 0 covered 0
+FRAME 1049 seconds 3.1 letters 0 covered 0
+FRAME 1050 seconds 3.1 letters 0 covered 0
+FRAME 1051 seconds 3.1 letters 0 covered 0
+FRAME 1052 seconds 3.1 letters 0 covered 0
+FRAME 1053 seconds 3.1 letters 0 covered 0
+FRAME 1054 seconds 3.1 letters 0 covered 0
+FRAME 1055 seconds 3.1 letters 0 covered 0
+FRAME 1056 seconds 3.1 letters 0 covered 0
+FRAME 1057 seconds 3.1 letters 0 covered 0
+FRAME 1058 seconds 3.2 letters 0 covered 0
+FRAME 1059 seconds 3.2 letters 0 covered 0
+FRAME 1060 seconds 3.2 letters 0 covered 0
+FRAME 1061 seconds 3.2 letters 0 covered 0
+RENDERED 27 frames, total seconds 85.9
+BUILT beat 11 objects 148 text planes 3 seconds 0.3
+FRAME 1062 seconds 4.7 letters 0 covered 0
+FRAME 1063 seconds 5.1 letters 0 covered 0
+FRAME 1064 seconds 4.3 letters 0 covered 0
+FRAME 1065 seconds 4.3 letters 475 covered 0
+FRAME 1066 seconds 4.3 letters 433 covered 0
+FRAME 1067 seconds 4.3 letters 458 covered 0
+FRAME 1068 seconds 4.3 letters 470 covered 0
+FRAME 1069 seconds 4.3 letters 451 covered 0
+FRAME 1070 seconds 4.3 letters 434 covered 0
+FRAME 1071 seconds 4.3 letters 482 covered 0
+FRAME 1072 seconds 4.3 letters 445 covered 0
+FRAME 1073 seconds 4.4 letters 467 covered 0
+FRAME 1074 seconds 4.5 letters 478 covered 0
+FRAME 1075 seconds 4.3 letters 453 covered 0
+FRAME 1076 seconds 4.3 letters 490 covered 0
+FRAME 1077 seconds 4.3 letters 469 covered 0
+FRAME 1078 seconds 4.3 letters 477 covered 0
+FRAME 1079 seconds 4.3 letters 477 covered 0
+FRAME 1080 seconds 4.3 letters 1671 covered 0
+FRAME 1081 seconds 4.3 letters 1692 covered 0
+FRAME 1082 seconds 4.3 letters 1678 covered 0
+FRAME 1083 seconds 4.3 letters 1713 covered 0
+FRAME 1084 seconds 4.3 letters 1700 covered 0
+FRAME 1085 seconds 4.3 letters 1673 covered 0
+FRAME 1086 seconds 4.3 letters 1756 covered 0
+FRAME 1087 seconds 4.3 letters 1711 covered 0
+FRAME 1088 seconds 4.6 letters 1740 covered 0
+RENDERED 27 frames, total seconds 118.5
+BUILT beat 11 objects 148 text planes 3 seconds 0.3
+FRAME 1089 seconds 4.7 letters 1719 covered 0
+FRAME 1090 seconds 5.0 letters 1734 covered 0
+FRAME 1091 seconds 4.2 letters 1757 covered 0
+FRAME 1092 seconds 4.2 letters 1797 covered 0
+FRAME 1093 seconds 4.2 letters 1751 covered 0
+FRAME 1094 seconds 4.5 letters 1737 covered 0
+FRAME 1095 seconds 4.2 letters 2889 covered 0
+FRAME 1096 seconds 4.2 letters 2873 covered 0
+FRAME 1097 seconds 4.2 letters 2813 covered 0
+FRAME 1098 seconds 4.2 letters 2847 covered 0
+FRAME 1099 seconds 4.2 letters 2791 covered 0
+FRAME 1100 seconds 4.2 letters 2845 covered 0
+FRAME 1101 seconds 4.1 letters 2913 covered 0
+FRAME 1102 seconds 4.2 letters 2896 covered 0
+FRAME 1103 seconds 4.2 letters 2880 covered 0
+FRAME 1104 seconds 4.2 letters 2876 covered 0
+FRAME 1105 seconds 4.2 letters 2957 covered 0
+FRAME 1106 seconds 4.2 letters 2883 covered 0
+FRAME 1107 seconds 4.2 letters 2879 covered 0
+FRAME 1108 seconds 4.4 letters 2994 covered 0
+FRAME 1109 seconds 4.2 letters 2947 covered 0
+FRAME 1110 seconds 4.2 letters 4175 covered 0
+FRAME 1111 seconds 4.2 letters 4172 covered 0
+FRAME 1112 seconds 4.2 letters 4190 covered 0
+FRAME 1113 seconds 4.2 letters 4187 covered 0
+FRAME 1114 seconds 4.2 letters 4130 covered 0
+FRAME 1115 seconds 4.2 letters 4266 covered 0
+RENDERED 27 frames, total seconds 114.9
+BUILT beat 11 objects 148 text planes 3 seconds 0.3
+FRAME 1116 seconds 4.2 letters 4206 covered 0
+FRAME 1117 seconds 4.4 letters 4285 covered 0
+FRAME 1118 seconds 4.9 letters 4276 covered 0
+FRAME 1119 seconds 4.8 letters 4292 covered 0
+FRAME 1120 seconds 4.2 letters 4272 covered 0
+FRAME 1121 seconds 4.2 letters 4323 covered 0
+FRAME 1122 seconds 4.2 letters 4304 covered 0
+FRAME 1123 seconds 4.2 letters 4394 covered 0
+FRAME 1124 seconds 4.2 letters 4339 covered 0
+FRAME 1125 seconds 4.2 letters 4679 covered 0
+FRAME 1126 seconds 4.5 letters 16567 covered 0
+FRAME 1127 seconds 4.5 letters 16495 covered 0
+FRAME 1128 seconds 4.8 letters 17432 covered 0
+FRAME 1129 seconds 4.4 letters 17463 covered 0
+FRAME 1130 seconds 4.4 letters 17527 covered 0
+FRAME 1131 seconds 4.5 letters 17616 covered 0
+FRAME 1132 seconds 4.5 letters 17515 covered 0
+FRAME 1133 seconds 4.2 letters 17568 covered 0
+FRAME 1134 seconds 4.1 letters 17953 covered 0
+FRAME 1135 seconds 4.2 letters 17852 covered 0
+FRAME 1136 seconds 4.2 letters 17863 covered 0
+FRAME 1137 seconds 4.2 letters 17811 covered 0
+FRAME 1138 seconds 4.2 letters 17932 covered 0
+FRAME 1139 seconds 4.2 letters 17900 covered 0
+FRAME 1140 seconds 4.2 letters 18088 covered 0
+FRAME 1141 seconds 4.2 letters 18027 covered 0
+FRAME 1142 seconds 4.5 letters 18076 covered 0
+RENDERED 27 frames, total seconds 117.6
+BUILT beat 11 objects 148 text planes 3 seconds 0.2
+FRAME 1143 seconds 2.7 letters 18137 covered 0
+FRAME 1144 seconds 3.2 letters 18143 covered 0
+FRAME 1145 seconds 2.6 letters 18144 covered 0
+FRAME 1146 seconds 2.6 letters 18213 covered 0
+FRAME 1147 seconds 2.6 letters 18264 covered 0
+FRAME 1148 seconds 2.7 letters 18286 covered 0
+FRAME 1149 seconds 2.6 letters 18371 covered 0
+FRAME 1150 seconds 2.6 letters 18437 covered 0
+FRAME 1151 seconds 2.6 letters 18449 covered 0
+FRAME 1152 seconds 2.6 letters 18468 covered 0
+FRAME 1153 seconds 2.6 letters 18399 covered 0
+FRAME 1154 seconds 2.6 letters 18576 covered 0
+FRAME 1155 seconds 2.6 letters 18528 covered 0
+FRAME 1156 seconds 2.6 letters 18527 covered 0
+FRAME 1157 seconds 2.6 letters 18511 covered 0
+FRAME 1158 seconds 2.6 letters 18616 covered 0
+FRAME 1159 seconds 2.7 letters 18712 covered 0
+FRAME 1160 seconds 2.6 letters 18685 covered 0
+FRAME 1161 seconds 2.6 letters 18569 covered 0
+FRAME 1162 seconds 2.7 letters 18681 covered 0
+FRAME 1163 seconds 2.6 letters 18691 covered 0
+FRAME 1164 seconds 2.7 letters 18698 covered 0
+FRAME 1165 seconds 2.6 letters 18725 covered 0
+FRAME 1166 seconds 2.6 letters 18732 covered 0
+FRAME 1167 seconds 2.6 letters 18664 covered 0
+FRAME 1168 seconds 2.6 letters 18651 covered 0
+FRAME 1169 seconds 2.6 letters 18663 covered 0
+RENDERED 27 frames, total seconds 71.7
+BUILT beat 12 objects 31 text planes 12 seconds 0.1
+FRAME 1170 seconds 4.0 letters 0 covered 0
+FRAME 1171 seconds 4.2 letters 860 covered 0
+FRAME 1172 seconds 4.9 letters 839 covered 0
+FRAME 1173 seconds 4.1 letters 891 covered 0
+FRAME 1174 seconds 4.2 letters 896 covered 0
+FRAME 1175 seconds 4.1 letters 2145 covered 0
+FRAME 1176 seconds 4.1 letters 2117 covered 0
+FRAME 1177 seconds 4.1 letters 2102 covered 0
+FRAME 1178 seconds 4.1 letters 3328 covered 0
+FRAME 1179 seconds 4.1 letters 3357 covered 0
+FRAME 1180 seconds 4.1 letters 3392 covered 0
+FRAME 1181 seconds 4.1 letters 3332 covered 0
+FRAME 1182 seconds 4.2 letters 5580 covered 0
+FRAME 1183 seconds 4.2 letters 5517 covered 0
+FRAME 1184 seconds 4.2 letters 5556 covered 0
+FRAME 1185 seconds 4.2 letters 5532 covered 0
+FRAME 1186 seconds 4.2 letters 6685 covered 0
+FRAME 1187 seconds 4.3 letters 6830 covered 0
+FRAME 1188 seconds 4.3 letters 6783 covered 0
+FRAME 1189 seconds 4.3 letters 6875 covered 0
+FRAME 1190 seconds 4.3 letters 8459 covered 0
+FRAME 1191 seconds 4.3 letters 8481 covered 0
+FRAME 1192 seconds 4.3 letters 8615 covered 0
+RENDERED 23 frames, total seconds 97.3
+BUILT beat 12 objects 31 text planes 12 seconds 0.1
+FRAME 1193 seconds 5.7 letters 10137 covered 0
+FRAME 1194 seconds 5.3 letters 10208 covered 0
+FRAME 1195 seconds 4.6 letters 10227 covered 0
+FRAME 1196 seconds 4.6 letters 10283 covered 0
+FRAME 1197 seconds 4.7 letters 10662 covered 0
+FRAME 1198 seconds 4.7 letters 10790 covered 0
+FRAME 1199 seconds 4.7 letters 10787 covered 0
+FRAME 1200 seconds 4.7 letters 10759 covered 0
+FRAME 1201 seconds 4.7 letters 12150 covered 0
+FRAME 1202 seconds 4.7 letters 12330 covered 0
+FRAME 1203 seconds 4.7 letters 12320 covered 0
+FRAME 1204 seconds 4.8 letters 12285 covered 0
+FRAME 1205 seconds 4.7 letters 13465 covered 0
+FRAME 1206 seconds 5.1 letters 13285 covered 0
+FRAME 1207 seconds 4.8 letters 13419 covered 0
+FRAME 1208 seconds 4.8 letters 14537 covered 0
+FRAME 1209 seconds 4.8 letters 14628 covered 0
+FRAME 1210 seconds 4.8 letters 14710 covered 0
+FRAME 1211 seconds 4.8 letters 14734 covered 0
+FRAME 1212 seconds 4.8 letters 15832 covered 0
+FRAME 1213 seconds 4.9 letters 15754 covered 0
+FRAME 1214 seconds 4.8 letters 15699 covered 0
+FRAME 1215 seconds 4.8 letters 15899 covered 0
+RENDERED 23 frames, total seconds 111.2
+BUILT beat 12 objects 31 text planes 12 seconds 0.1
+FRAME 1216 seconds 3.0 letters 15916 covered 0
+FRAME 1217 seconds 3.0 letters 15990 covered 0
+FRAME 1218 seconds 3.0 letters 16006 covered 0
+FRAME 1219 seconds 3.5 letters 0 covered 0
+FRAME 1220 seconds 3.2 letters 0 covered 0
+FRAME 1221 seconds 2.7 letters 0 covered 0
+FRAME 1222 seconds 2.7 letters 0 covered 0
+FRAME 1223 seconds 2.6 letters 0 covered 0
+FRAME 1224 seconds 2.6 letters 0 covered 0
+FRAME 1225 seconds 2.6 letters 0 covered 0
+FRAME 1226 seconds 2.4 letters 0 covered 0
+FRAME 1227 seconds 2.4 letters 0 covered 0
+FRAME 1228 seconds 2.3 letters 0 covered 0
+FRAME 1229 seconds 2.3 letters 0 covered 0
+FRAME 1230 seconds 2.3 letters 0 covered 0
+FRAME 1231 seconds 2.3 letters 0 covered 0
+FRAME 1232 seconds 2.3 letters 0 covered 0
+FRAME 1233 seconds 2.3 letters 0 covered 0
+FRAME 1234 seconds 2.3 letters 0 covered 0
+FRAME 1235 seconds 2.3 letters 0 covered 0
+FRAME 1236 seconds 2.3 letters 0 covered 0
+FRAME 1237 seconds 2.3 letters 0 covered 0
+RENDERED 22 frames, total seconds 56.8

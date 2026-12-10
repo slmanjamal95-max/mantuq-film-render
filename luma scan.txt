@@ -1,0 +1,1 @@
+frames 1456; jumps over 6 outside the cuts and the dip: [(98, 6.5), (102, -7.1), (105, -6.3), (106, -8.2)]; one-frame dips or spikes over 4: []

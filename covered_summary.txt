@@ -1,0 +1,4 @@
+frames with 3D text checked: 908
+frames with a letter covered by an object (more than 3 px): 0 []
+frames with a letter covered by a 2D overlay (more than 3 px): 0 []
+max covered px, objects: 0  overlays: 0
