@@ -1,0 +1,55 @@
+name: kit probe
+# Fetches the CC0 character kit from its original page on the runner, prints its licence files, renders a turnaround.
+# Standard GitHub-hosted runner on a public repository: no billed minutes.
+on:
+  push:
+    branches: [kit]
+permissions:
+  contents: write
+jobs:
+  kit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: bl
+          key: blender-4.2.3-linux-x64
+      - uses: actions/cache@v4
+        id: kitc
+        with:
+          path: kit
+          key: ubc-standard-2026-12-10
+      - name: blender (official Linux build, GPL)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxi6 libxkbcommon0 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 > /dev/null
+          if [ ! -x bl/blender ]; then
+            curl -sSL -o b.tar.xz https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz
+            tar -xf b.tar.xz && mv blender-4.2.3-linux-x64 bl && rm b.tar.xz
+          fi
+      - name: fetch kit from its original page
+        if: steps.kitc.outputs.cache-hit != 'true'
+        run: |
+          python3 tools/fetch_kit.py kitdl
+          mkdir -p kit && unzip -q kitdl/kit.zip -d kit && sha256sum kitdl/kit.zip | tee kit/ZIP_SHA256.txt
+      - name: licence files in the kit
+        run: |
+          mkdir -p res
+          find kit -iname '*licen*' -o -iname '*readme*' | tee res/licence_files.txt
+          find kit \( -iname '*licen*' -o -iname '*readme*' \) -type f -size -64k -exec sh -c 'echo "===== $1"; cat "$1"' _ {} \; | tee res/licence_text.txt
+          cp kit/ZIP_SHA256.txt res/ || true
+          du -sh kit; find kit -type f | head -300 > res/kit_files.txt
+      - name: probe
+        run: |
+          ./bl/blender -b --factory-startup -P film/kitprobe.py -- $PWD/kit $PWD/res 2>&1 | grep -vE '^(Fra:|Saved:| Time:)' | tail -400 > res/probe_log.txt || true
+          tail -40 res/probe_log.txt
+      - name: push results to orphan branch out-kit
+        run: |
+          cd res
+          echo "run ${{ github.run_id }} | commit ${{ github.sha }} | $(date -u)" > status.txt
+          git init -q -b out-kit
+          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git add -A; git commit -qm "kit probe ${{ github.sha }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" out-kit
