@@ -201,18 +201,14 @@ class Char:
                 keep.add(v.index)
         dels = [v for v in bm.verts if v.index not in keep]
         bmesh.ops.delete(bm, geom=dels, context='VERTS')
-        for v in bm.verts: v.co = v.co + v.normal * 0.016
+        for v in bm.verts: v.co = v.co + v.normal * 0.02
         sme = bpy.data.meshes.new('scarf_' + self.key); bm.to_mesh(sme); bm.free()
         ob = core.link(bpy.data.objects.new('scarf_' + self.key, sme)); ob.matrix_world = self.body.matrix_world.copy()
         sme.materials.clear(); sme.materials.append(mat(self.cfg['scarf'])); sme.shade_smooth()
         for g in self.body.vertex_groups: ob.vertex_groups.new(name=g.name)
         ob.parent = self.arm; ob.matrix_parent_inverse = self.arm.matrix_world.inverted()
         am = ob.modifiers.new('arm', 'ARMATURE'); am.object = self.arm
-        sm = ob.modifiers.new('sm', 'SMOOTH'); sm.factor = 1.0; sm.iterations = 12
-        so = ob.modifiers.new('sol', 'SOLIDIFY'); so.thickness = 0.006
-        for m in (sm,):
-            with bpy.context.temp_override(object=ob, active_object=ob):
-                bpy.ops.object.modifier_move_to_index(modifier=m.name, index=0)
+        so = ob.modifiers.new('sol', 'SOLIDIFY'); so.thickness = 0.006   # no smoothing: it shrank the cap into the head
         self.meshes.append(ob)
 
     def _skirt(self):

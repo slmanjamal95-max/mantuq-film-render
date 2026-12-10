@@ -1,0 +1,130 @@
+name: film v3 render
+# Public repository, GitHub-hosted standard runners only (no billed minutes). film/MODE picks probe or full.
+# Fonts are fetched in the one job that draws text and are never uploaded; the CC0 kit lives only in the cache.
+on:
+  push:
+    branches: [render]
+concurrency:
+  group: render
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+      mode: ${{ steps.m.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: |
+          echo "mode=$(cut -d' ' -f1 film/MODE | tr -d '\r')" >> $GITHUB_OUTPUT
+          echo "matrix=$(python3 tools/plan.py)" >> $GITHUB_OUTPUT
+          python3 tools/plan.py
+      - uses: actions/cache@v4
+        with: {path: bl, key: blender-4.2.3-linux-x64}
+      - uses: actions/cache@v4
+        id: kitc
+        with: {path: kit, key: ubc-standard-2026-12-10}
+      - name: tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxi6 libxkbcommon0 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 > /dev/null
+          pip install --quiet pillow numpy
+          if [ ! -x bl/blender ]; then
+            curl -sSL -o b.tar.xz https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz
+            tar -xf b.tar.xz && mv blender-4.2.3-linux-x64 bl && rm b.tar.xz
+          fi
+      - name: kit (CC0, from its original page)
+        if: steps.kitc.outputs.cache-hit != 'true'
+        run: |
+          python3 tools/fetch_kit.py kitdl
+          mkdir -p kit && unzip -q kitdl/kit.zip -d kit && sha256sum kitdl/kit.zip | tee kit/ZIP_SHA256.txt
+          cat "kit/Universal Base Characters[Standard]/License_Standard.txt"
+      - name: fonts (fetched, never committed or uploaded) and every text texture
+        run: |
+          bash tools/fetch_fonts.sh fonts
+          python3 tools/make_tex.py tex_out
+          rm -rf fonts
+      - name: thumbnails (our own 3D scenes)
+        run: |
+          ./bl/blender -b --factory-startup -P film/film.py -- $PWD/tex_out $PWD/thumbs $PWD/kit $PWD/thumbs thumbs 2>&1 | grep -E "THUMB|RENDERED|HEAD|Error|Traceback|line [0-9]" | head -80
+          ls thumbs | wc -l; test -f thumbs/street.png
+      - uses: actions/upload-artifact@v4
+        with: {name: tex, path: tex_out/, retention-days: 3}
+      - uses: actions/upload-artifact@v4
+        with: {name: thumbs, path: thumbs/, retention-days: 3}
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.prep.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: tex, path: tex_out}
+      - uses: actions/download-artifact@v4
+        with: {name: thumbs, path: thumbs}
+      - uses: actions/cache/restore@v4
+        with: {path: bl, key: blender-4.2.3-linux-x64}
+      - uses: actions/cache/restore@v4
+        with: {path: kit, key: ubc-standard-2026-12-10}
+      - name: libs
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxi6 libxkbcommon0 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 ffmpeg > /dev/null
+          pip install --quiet pillow numpy
+      - name: render ${{ matrix.frames }}
+        run: |
+          mkdir -p fr out
+          ./bl/blender -b --factory-startup -P film/film.py -- $PWD/tex_out $PWD/thumbs $PWD/kit $PWD/fr "${{ matrix.frames }}" 2>&1 \
+            | tee log.txt | grep -E "FRAME|BUILT|RENDERED|HEAD|Error|Traceback|line [0-9]" | head -400
+          grep -E "FRAME|BUILT|RENDERED" log.txt > out/time-${{ matrix.part }}.txt || true
+          test -n "$(ls fr/f*.png)"
+      - name: overlay check and package
+        run: |
+          python3 post/check_overlay.py fr tex_out || true
+          cp fr/covered-*.csv out/ 2>/dev/null || true
+          cp fr/mA*.png out/ 2>/dev/null || true
+          if [ "${{ needs.prep.outputs.mode }}" = "probe" ]; then
+            for f in fr/f*.png; do python3 -c "from PIL import Image;import sys;Image.open(sys.argv[1]).convert('RGB').save(sys.argv[2],quality=93)" $f out/$(basename $f .png).jpg; done
+          else
+            first=$(ls fr/f*.png | head -1 | sed 's/.*f0*\([0-9][0-9]*\)\.png/\1/'); [ -z "$first" ] && first=0
+            ffmpeg -loglevel error -y -framerate 25 -start_number $first -i fr/f%04d.png -c:v libx264 -preset slow -crf 10 -pix_fmt yuv444p out/seg-${{ matrix.part }}.mp4
+          fi
+      - uses: actions/upload-artifact@v4
+        with: {name: 'r-${{ matrix.part }}', path: out/, retention-days: 3}
+  collect:
+    needs: [prep, render]
+    if: always() && needs.prep.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: dl, pattern: 'r-*', merge-multiple: true}
+      - uses: actions/download-artifact@v4
+        with: {name: tex, path: tex_out}
+      - uses: actions/download-artifact@v4
+        with: {name: thumbs, path: thumbs}
+      - name: tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm > /dev/null
+          pip install --quiet pillow numpy mido
+      - name: assemble and check
+        run: bash post/collect.sh "${{ needs.prep.outputs.mode }}" dl tex_out thumbs res
+      - name: push results to orphan branch out-film
+        if: always()
+        run: |
+          mkdir -p res; cd res
+          echo "run ${{ github.run_id }} attempt ${{ github.run_attempt }} | commit ${{ github.sha }} | mode ${{ needs.prep.outputs.mode }} | render ${{ needs.render.result }} | $(date -u)" > status.txt
+          git init -q -b out-film
+          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git add -A; git commit -qm "film v3 ${{ needs.prep.outputs.mode }} for ${{ github.sha }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" out-film
