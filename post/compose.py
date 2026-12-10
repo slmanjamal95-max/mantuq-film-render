@@ -47,8 +47,11 @@ for f in range(T.NFRAMES):
     d = T.dip(f)
     if 0 < d < 1 or (d >= 1 and f <= T.LAST3D): img = img * (1 - d) + green * d
     for name, a, dy in T.overlays(f):
+        name, _, xr = name.partition('@')
         c, al = ov(name)
         if dy: c = np.roll(c, dy, axis=0); al = np.roll(al, dy, axis=0)
+        if xr:
+            al = al.copy(); al[:, int(float(xr) * W):] = 0
         k = al * a
         img = img * (1 - k) + c * k
     enc.stdin.write((np.clip(img, 0, 1) * 255 + 0.5).astype(np.uint8).tobytes())

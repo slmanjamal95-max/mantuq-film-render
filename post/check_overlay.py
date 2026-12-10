@@ -21,7 +21,8 @@ for csv in glob.glob(os.path.join(FD, 'covered-*.csv')):
         L = np.asarray(Image.open(mb).convert('L')) > 127
         under = 0
         for name, a, dy in timeline.overlays(f):
-            if name.startswith('E'): continue
+            name = name.partition('@')[0]
+            if name in ('E1', 'E2', 'E3'): continue
             al = np.roll(ov(name), dy, axis=0) * a
             under += int((L & (al > 0.25)).sum())
         rows.append('%d,%d,%d,%d' % (f, letters, cov, under))

@@ -12,8 +12,12 @@ def ramp(t, a, d):
     x = max(0.0, min(1.0, (t - a) / d)); return x * x * (3 - 2 * x)
 
 def overlays(f):
-    """[(name, alpha, dy_px)] for frame f, bottom to top."""
+    """[(name, alpha, dy_px)] for frame f, bottom to top. A name with '@x' carries a left-to-right reveal (0..1)."""
     t = f / FPS; out = []
+    if 38.4 <= t < 41.4:   # B10: the emotion curve draws on, markers drop on 39.6 and 40.2 (v2)
+        k = 1 - ramp(t, 41.1, 0.3)
+        out.append(('EMO@%.3f' % (0.08 + 0.54 * ramp(t, 38.6, 2.0)), k, 0))   # the curve runs from x 160 to 1180
+        out.append(('MK1', ramp(t, 39.6, 0.25) * k, int(round(16 * (1 - ramp(t, 39.6, 0.25)))))); out.append(('MK2', ramp(t, 40.2, 0.25) * k, int(round(16 * (1 - ramp(t, 40.2, 0.25))))))
     if t < 3.6 and t >= 0.6: out.append(('BRK', 1.0, 0))
     if 10.2 <= t < 11.4: out.append(('SDH1', ramp(t, 10.2, 0.12), 0))
     if 11.4 <= t < 13.8: out.append(('SDH2', 1.0, 0))

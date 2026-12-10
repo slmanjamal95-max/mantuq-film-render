@@ -65,6 +65,7 @@ class Char:
         self.rest = {pb.name: pb.matrix.copy() for pb in self.arm.pose.bones}
         self._head_rest()
         self._dress()
+        self._trims()
         self._add_hair()
         if cfg.get('scarf'): self._scarf()
         if cfg.get('glasses'): self._glasses()
@@ -127,6 +128,7 @@ class Char:
             r = max(set(regs), key=regs.count)
             p.material_index = slots[r]
         # loosen the clothes and smooth away the anatomy under them
+        self._vreg = vreg
         cloth = [i for i, r in enumerate(vreg) if r in ('top', 'legs')]
         torso = [i for i, r in enumerate(vreg) if r == 'top' and any(k in names.get(g.group, '').lower() for g in me.vertices[i].groups if g.weight > 0.3 for k in ('spine', 'pelvis', 'clavicle'))]
         vg = self.body.vertex_groups.new(name='cloth'); vg2 = self.body.vertex_groups.new(name='torso')
@@ -147,6 +149,40 @@ class Char:
                 o.data.materials.clear(); o.data.materials.append(toon('eyes_' + self.key, image=img, lo=0.95, hi=1.0) if img else mat('white'))
             elif 'brow' in n:
                 o.data.materials.clear(); o.data.materials.append(mat(cfg['hair_col']))
+
+    def _trims(self):
+        """A rib collar and two cuffs laid over the jagged edges where the painted clothes meet the skin."""
+        import numpy as np
+        bpy.context.view_layer.update()
+        me = self.body.data; dg = bpy.context.evaluated_depsgraph_get()
+        ev = self.body.evaluated_get(dg).data; Mw = self.body.matrix_world
+        fs = {}
+        for p in me.polygons:
+            fs.setdefault(p.material_index, set()).update(p.vertices)
+        skin, top = fs.get(0, set()), fs.get(1, set())
+        edge = [i for i in (skin & top)]
+        if not edge: return
+        P = {i: Mw @ ev.vertices[i].co for i in edge}
+        anchors = {'neck': self.head_pos(self.B['neck']), 'l': self.head_pos(self.B['ha_l']), 'r': self.head_pos(self.B['ha_r'])}
+        groups = {k: [] for k in anchors}
+        for i, p in P.items():
+            k = min(anchors, key=lambda a: (p - anchors[a]).length)
+            if (p - anchors[k]).length < 0.16: groups[k].append(p)
+        col = self.cfg['top']
+        for k, pts in groups.items():
+            if len(pts) < 8 or (k == 'neck' and self.cfg.get('scarf')): continue
+            A = np.array([tuple(p) for p in pts]); c = A.mean(0); w, v = np.linalg.eigh(np.cov((A - c).T))
+            n = Vector(v[:, 0]); c = Vector(c)
+            rad = float(np.mean([((Vector(p) - c) - n * (Vector(p) - c).dot(n)).length for p in A])) + 0.004
+            minor = 0.011 if k == 'neck' else 0.009
+            bpy.ops.mesh.primitive_torus_add(major_radius=rad, minor_radius=minor, major_segments=48, minor_segments=10, location=c)
+            t = bpy.context.active_object; t.name = 'trim_%s_%s' % (k, self.key)
+            t.rotation_mode = 'QUATERNION'; t.rotation_quaternion = Vector((0, 0, 1)).rotation_difference(n)
+            t.data.materials.append(mat(col) if not col.startswith('#') else toon(col, col)); t.data.shade_smooth()
+            bpy.context.view_layer.update(); mw = t.matrix_world.copy()
+            t.parent = self.arm; t.parent_type = 'BONE'; t.parent_bone = (self.B['sp3'] if k == 'neck' else self.B['la_' + k]).name
+            bpy.context.view_layer.update(); t.matrix_world = mw
+            self.meshes.append(t)
 
     def _move_to(self, m, i):
         ob = self.body
@@ -339,17 +375,21 @@ class Char:
             self.reach(s, sh + Vector((0, 0, -0.55)) + out * spread + f * 0.06, -f * 0.3 + out)
             self.curl(s, 0.35, 0.2)
 
-    def sit(self, seat_z=None):
-        """Thighs forward, shins down. The armature stays where it is; the caller places it on the chair."""
+    def sit(self, seat_z=0.48):
+        """Thighs forward, shins down, then the whole figure lowered so the hips rest on a seat at seat_z."""
         f, up, side = self.basis()
         for s in ('l', 'r'):
             th, ca = self.B['th_' + s], self.B['ca_' + s]
             hip = self.head_pos(th); lt = (self.tail_pos(th) - hip).length
-            knee = hip + f * lt + Vector((0, 0, -0.02)) + side * (0.05 if s == 'l' else -0.05)
+            knee = hip + f * lt + Vector((0, 0, -0.03)) + side * (0.04 if s == 'l' else -0.04)
             self.aim(th, knee)
             lc = (self.tail_pos(ca) - self.head_pos(ca)).length
-            self.aim(ca, self.head_pos(ca) + Vector((0, 0, -lc)) + f * 0.05)
-            ft = self.B['ft_' + s]; self.aim(ft, self.head_pos(ft) + f * 0.15 + Vector((0, 0, -0.02)))
+            self.aim(ca, self.head_pos(ca) + Vector((0, 0, -lc)) + f * 0.06)
+            ft = self.B['ft_' + s]; self.aim(ft, self.head_pos(ft) + f * 0.15 + Vector((0, 0, -0.03)))
+        bpy.context.view_layer.update()
+        hz = self.head_pos(self.B['pelvis']).z
+        self.arm.location.z -= hz - (seat_z + 0.09)
+        bpy.context.view_layer.update()
 
     def look(self, target_world, amount=1.0):
         hb = self.B['head']; nk = self.B['neck']

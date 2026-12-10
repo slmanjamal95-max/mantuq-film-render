@@ -42,12 +42,12 @@ def room_dark():
     core.C['DIM'] = 0.75
     layla = chars.Char('layla', loc=(0, 0.05, 0), facing=R(0))
     core.C['DIM'] = 1.0
-    layla.sit(); layla.lean(R(10))
+    layla.sit(0.475); layla.lean(R(10))
     f, up, left = layla.basis()
     hp = layla.head_pos(layla.B['ha_l'])
     for s, sg in (('l', 1), ('r', -1)):
         sh = layla.head_pos(layla.B['ua_' + s])
-        layla.reach(s, sh + f * 0.38 + left * sg * 0.06 + Vector((0, 0, -0.33)), Vector((0, 0, -1)) + left * sg)
+        layla.reach(s, sh + f * 0.36 + left * sg * 0.06 + Vector((0, 0, -0.26)), Vector((0, 0, -1)) + left * sg)
         layla.curl(s, 0.45, 0.25)
     # chair
     box('seat', (0.46, 0.46, 0.07), (0, 0.15, 0.44), 'chair', bevel=0.02)
@@ -120,20 +120,19 @@ def hall(audience=True):
     lec.curl('r', 0.2, 0.1)
     out['lecturer'] = lec
     if audience:
-        base_m = chars.Char('omar', loc=(-30, 0, 0), facing=R(0)); base_m.sit()
-        base_f = chars.Char('layla', loc=(-32, 0, 0), facing=R(0)); base_f.sit()
+        base_m = chars.Char('omar', loc=(-30, 0, 0), facing=R(0)); base_m.sit(0.51)
+        base_f = chars.Char('layla', loc=(-32, 0, 0), facing=R(0)); base_f.sit(0.51)
         for b in (base_m, base_f):
             for s in ('l', 'r'):
                 sh = b.head_pos(b.B['ua_' + s]); fb, upb, lb = b.basis()
                 b.reach(s, sh + fb * 0.3 + lb * (0.1 if s == 'l' else -0.1) + Vector((0, 0, -0.38)), Vector((0, 0, -1)))
-            b.hide(True)
         tops = ['#3F5A4A', '#2E3D52', '#7A3B32', '#B7A27F', '#4A4A58', '#2B3A2A', '#8E6E4E']
         rnd = random.Random(4); out['aud'] = []
         for r, (y, z) in enumerate(rows[:5]):
             for k in range(9):
                 if rnd.random() < 0.45: continue
                 src = base_f if rnd.random() < 0.45 else base_m
-                obs = chars.clone(src, (-4.4 + k * 1.1, y - 0.1, z), R(180), top=rnd.choice(tops))
+                obs = chars.clone(src, (-4.4 + k * 1.1, y - 0.1, z + src.arm.location.z), R(180), top=rnd.choice(tops))
                 out['aud'].append(obs)
         for b in (base_m, base_f):
             for o in b.meshes: o.hide_render = True
@@ -170,8 +169,8 @@ def desk_room():
     NRM = Vector((math.sin(th8), -math.cos(th8), 0)); RIGHT = Vector((math.cos(th8), math.sin(th8), 0))
     SC = Vector((-0.3, 0.752, MZ)) + NRM * 0.0215
     scr = {}
-    for k in ('S0', 'S1', 'S2'):
-        scr[k] = text_plane('scr' + k, k, 1.0, tuple(SC), (R(90), 0, th8), show='SHOW_' + k)
+    for i, k in enumerate(('S0', 'S1', 'S2')):
+        scr[k] = text_plane('scr' + k, k, 1.0, tuple(SC + NRM * 0.0006 * i), (R(90), 0, th8), show='SHOW_' + k)
     def spt(u, v, off):  # screen (u, v) in 0..1 to world, off metres in front of the glass
         return SC + RIGHT * (u - 0.5) * 1.0 + Vector((0, 0, (v - 0.5) * 0.6)) + NRM * off
     # chair to the right of the monitor, turned to the screen (locked from the test: he sits beside it, not in front)
@@ -211,8 +210,8 @@ def b0():
     def anim(f): pass
     def camf(f):
         k = ease(f / 89.0)
-        d = 1.15 - 0.12 * k
-        look_cam(cam, tg, ec + fwd * d - side * 0.55 + Vector((0, 0, 0.05)), ec + Vector((0, 0, -0.08)) - side * 0.12)
+        d = 1.75 - 0.15 * k
+        look_cam(cam, tg, ec + fwd * d - side * 0.8 + Vector((0, 0, 0.08)), ec + Vector((0, 0, -0.16)) - side * 0.25)
     return anim, camf, False
 
 def b1():
@@ -248,26 +247,26 @@ def b1():
 def b2():
     void('#18201A')
     cam, tg = core.camera('cam', 38)
-    rib = gold_ribbon('wave', 200, 3.4, 0.16, 0.012); rib.location = (0.4, 0, -0.15)
-    rib2 = gold_ribbon('wave2', 200, 3.4, 0.16, 0.0125, '#F3F0E7'); rib2.location = (0.4, -0.002, -0.15)
-    tr = text_plane('tr', 'TRL', 3.4, (0.4, 0, 0.6), show='TRS', wipe='TRW', wipe_dir=-1)
+    rib = gold_ribbon('wave', 200, 2.6, 0.15, 0.011); rib.location = (0.35, 0, -0.2)
+    rib2 = gold_ribbon('wave2', 200, 2.6, 0.15, 0.0115, '#F3F0E7'); rib2.location = (0.35, -0.002, -0.2)
+    tr = text_plane('tr', 'TRL', 2.6, (0.35, 0, 0.5), show='TRS', wipe='TRW', wipe_dir=-1)
     # busts: two real characters behind round plinths, small
-    L = chars.Char('layla', loc=(-2.6, 0.6, -1.25), facing=R(10), scale=0.62)
-    O = chars.Char('omar', loc=(-1.85, 0.7, -1.25), facing=R(-10), scale=0.62)
+    L = chars.Char('layla', loc=(-1.95, 0.35, -1.55), facing=R(12), scale=0.85)
+    O = chars.Char('omar', loc=(-1.25, 0.45, -1.55), facing=R(-12), scale=0.85)
     for c in (L, O): c.arms_down(0.08)
-    cyl('plinth1', 0.3, 0.3, 1.0, (-2.6, 0.6, -0.92), '#2B3A2A'); cyl('plinth2', 0.3, 0.3, 1.0, (-1.85, 0.7, -0.92), '#2B3A2A')
-    s1 = text_plane('spk1', 'SPK1', 0.6, (-2.6, 0.27, -0.62), show='SP1')
-    s2 = text_plane('spk2', 'SPK2', 0.6, (-1.85, 0.37, -0.62), show='SP2')
+    cyl('plinth1', 0.27, 0.27, 1.0, (-1.95, 0.35, -0.75), '#2B3A2A'); cyl('plinth2', 0.27, 0.27, 1.0, (-1.25, 0.45, -0.75), '#2B3A2A')
+    s1 = text_plane('spk1', 'SPK1', 0.5, (-1.95, 0.06, -0.47), show='SP1')
+    s2 = text_plane('spk2', 'SPK2', 0.5, (-1.25, 0.16, -0.47), show='SP2')
     def anim(f):
         t = (f - FR[2]) / 25.0
         setval('TRS', ease(t / 0.3)); setval('TRW', min(1.05, 0.05 + 0.168 * math.floor(t / 0.3 + 1)))  # one word per 0.3 s
         rib.data.bevel_factor_start = 0.0; rib.data.bevel_factor_end = 1.0
         rib2.data.bevel_factor_end = ease((t - 1.6) / 1.2) * 0.5  # Omar's stretch recolours ivory from 7.6 s
         setval('SP1', eout((t - 1.8) / 0.3)); setval('SP2', eout((t - 2.4) / 0.3))
-        s1.location.z = -0.62 - 0.05 * (1 - eout((t - 1.8) / 0.3)); s2.location.z = -0.62 - 0.05 * (1 - eout((t - 2.4) / 0.3))
+        s1.location.z = -0.47 - 0.05 * (1 - eout((t - 1.8) / 0.3)); s2.location.z = -0.47 - 0.05 * (1 - eout((t - 2.4) / 0.3))
     def camf(f):
         t = (f - FR[2]) / 25.0; k = ease(t / 3.6)
-        look_cam(cam, tg, Vector((-0.6, -6.6, 0.35)).lerp(Vector((-0.45, -6.0, 0.3)), k), Vector((-0.5, 0, 0.0)))
+        look_cam(cam, tg, Vector((-0.55, -4.9, 0.35)).lerp(Vector((-0.45, -4.5, 0.3)), k), Vector((-0.45, 0, 0.05)))
     return anim, camf, True
 
 def b3():
@@ -287,14 +286,14 @@ def b4():
     names = ['LAR', 'LEN', 'LTR', 'LFR', 'LID']
     panels = []
     for i, n in enumerate(names):
-        p = text_plane('p' + n, n, 1.5, (-0.45, -2.2, 1.9), show='PS%d' % i); panels.append(p)
+        p = text_plane('p' + n, n, 1.3, (-0.25, -2.2, 1.85), show='PS%d' % i); panels.append(p)
     def anim(f):
         t = (f - FR[4]) / 25.0
         for i, p in enumerate(panels):
             k = 1.0 if i == 0 else eout((t - 0.3 * i) / 0.45)
-            p.location = (-0.45, -2.2 - 0.04 * i, 1.9 - 0.24 * i * k)
+            p.location = (-0.25, -2.2 - 0.04 * i, 1.85 - 0.21 * i * k)
             p.rotation_euler = (R(90), 0, R(-4) * (i - 2) * k)
-            setval('PS%d' % i, k * (0.6 if (t > 2.4 and i != 1) else 1.0))
+            setval('PS%d' % i, k * (0.8 if (t > 2.4 and i != 1) else 1.0))
     def camf(f):
         t = (f - FR[4]) / 25.0; k = ease(t / 4.2)
         look_cam(cam, tg, Vector((0.25, -5.2, 1.5)).lerp(Vector((0.25, -5.0, 1.47)), k), Vector((0.25, 0, 1.45)))
@@ -319,17 +318,18 @@ def b6():
     ex, spt, NRM, RIGHT = D['ex'], D['spt'], D['NRM'], D['RIGHT']
     cam, tg = core.camera('cam', 35)
     # cards: EN card over the upper left of the screen, AR card over the upper right; the tap lands on each card's right border
-    ke0 = text_plane('ke0', 'KE0', 0.3, tuple(spt(0.36, 0.72, 0.006)), (R(90), 0, D['th8']), show='KE0S')
-    ke1 = text_plane('ke1', 'KE1', 0.3, tuple(spt(0.36, 0.72, 0.007)), (R(90), 0, D['th8']), show='KE1S', wipe='KE1W', wipe_dir=1)
-    ka0 = text_plane('ka0', 'KA0', 0.3, tuple(spt(0.66, 0.72, 0.006)), (R(90), 0, D['th8']), show='KA0S')
-    ka1 = text_plane('ka1', 'KA1', 0.3, tuple(spt(0.66, 0.72, 0.007)), (R(90), 0, D['th8']), show='KA1S', wipe='KA1W', wipe_dir=-1)
-    ok = text_plane('ok', 'OK', 0.3, tuple(spt(0.5, 0.47, 0.008)), (R(90), 0, D['th8']), show='OKS')
+    CU, VE, VA = 0.62, 0.80, 0.56
+    ke0 = text_plane('ke0', 'KE0', 0.3, tuple(spt(CU, VE, 0.006)), (R(90), 0, D['th8']), show='KE0S')
+    ke1 = text_plane('ke1', 'KE1', 0.3, tuple(spt(CU, VE, 0.007)), (R(90), 0, D['th8']), show='KE1S', wipe='KE1W', wipe_dir=1)
+    ka0 = text_plane('ka0', 'KA0', 0.3, tuple(spt(CU, VA, 0.006)), (R(90), 0, D['th8']), show='KA0S')
+    ka1 = text_plane('ka1', 'KA1', 0.3, tuple(spt(CU, VA, 0.007)), (R(90), 0, D['th8']), show='KA1S', wipe='KA1W', wipe_dir=-1)
+    ok = text_plane('ok', 'OK', 0.3, tuple(spt(0.27, 0.66, 0.008)), (R(90), 0, D['th8']), show='OKS')
     sty = cyl('stylus', 0.0045, 0.0028, 1.0, (0, 0, 0), 'gold', seg=16)
     ringm = flat('ringm', '#D9B46F', 1.0, alpha_val='RING')
     rg = core.torus('ring', 1.0, 0.07, (0, 0, 0), ringm, rot=(R(90), 0, D['th8'])); core.NOLINE.append(rg)
     # tap targets: the middle of each card's right border (no letter there)
-    TE = spt(0.36 + 0.15 + 0.006, 0.72, 0.008)
-    TA = spt(0.66 + 0.15 + 0.006, 0.72, 0.008)
+    TE = spt(CU + 0.15 + 0.006, VE, 0.008)   # just outside each card's right border, mid height: no letter there
+    TA = spt(CU + 0.15 + 0.006, VA, 0.008)
     ex.sit(); ex.lean(R(14))
     f0, up0, left0 = ex.basis()
     REST = ex.head_pos(ex.B['ua_l']) + f0 * 0.36 + left0 * 0.02 + Vector((0, 0, -0.30))
@@ -375,8 +375,8 @@ def b6():
             cam.data.lens = 35
         else:
             k = ease((t - 22.9) / 4.1)
-            aim = spt(0.53, 0.58, 0.0)
-            look_cam(cam, tg, aim + NRM * (0.95 - 0.12 * k) + RIGHT * 0.05 + Vector((0, 0, 0.03)), aim)
+            aim = spt(0.6, 0.42, 0.0)   # screen subtitles sit above the caption band
+            look_cam(cam, tg, aim + NRM * (1.28 - 0.1 * k) + RIGHT * 0.06 + Vector((0, 0, 0.03)), aim)
             cam.data.lens = 35
     return anim, camf, True
 
@@ -386,7 +386,7 @@ def b7():
     gate = empty('gate', (0.2, 0, 0.6))
     for nm, sz, p in (('gl', (0.06, 0.06, 2.4), (-0.95, 0, 0)), ('gr', (0.06, 0.06, 2.4), (0.95, 0, 0)), ('gt', (1.96, 0.06, 0.06), (0, 0, 1.2)), ('gb', (1.96, 0.06, 0.06), (0, 0, -1.2))):
         b = box(nm, sz, p, 'gold', bevel=0.01); b.parent = gate
-    door = box('door', (1.84, 0.03, 0.05), (0.2, 0, 1.75), 'gold', bevel=0.01)
+    door = box('lock', (0.16, 0.04, 0.16), (0.2, -0.02, 1.8), 'gold', rot=(0, R(45), 0), bevel=0.01)
     fl = text_plane('file', 'FILE', 1.25, (-3.5, -0.05, 0.6), show='FILES')
     gauges = []
     for i in range(3):
@@ -399,9 +399,9 @@ def b7():
         cu.bevel_depth = 0.026; cu.bevel_resolution = 3
         arc = core.link(bpy.data.objects.new('arc%d' % i, cu)); arc.location = (x, 0.18, z); cu.materials.append(flat('arcm%d' % i, '#D9B46F'))
         core.NOLINE.append(arc)
-        lab = text_plane('g%d' % i, 'G%d' % (i + 1), 0.72, (x + 0.8, 0.18, z), show='GS%d' % i)
+        lab = text_plane('g%d' % i, 'G%d' % (i + 1), 0.9, (x + 0.85, 0.18, z), show='GS%d' % i)
         gauges.append(arc)
-    cnt = text_plane('cnt', 'CNT', 1.2, (0.2, -0.05, -0.62), show='CNTS')
+    cnt = text_plane('cnt', 'CNT', 1.1, (0.2, -0.05, -0.42), show='CNTS')
     def anim(f):
         t = (f - FR[7]) / 25.0
         setval('FILES', ease(t / 0.3))
@@ -413,8 +413,8 @@ def b7():
             lock = (t - 2.4) / 0.25
             s = 1 + 0.08 * math.sin(math.pi * max(0, min(1, lock)))
             a.scale = (s, s, s)
-        door.location.z = 1.75 - 0.55 * eout((t - 3.6) / 0.3) if t < 3.9 else 1.2 + 0.0
-        door.scale.x = 1.0
+        k = back((t - 3.6) / 0.3) if t >= 3.6 else 0.0
+        door.scale = (max(k, 0.001),) * 3
         setval('CNTS', ease((t - 3.0) / 0.4))
     def camf(f):
         t = (f - FR[7]) / 25.0; k = ease(t / 4.8)
@@ -463,43 +463,26 @@ def b9():
     return anim, camf, True
 
 def b10():
+    """Omar, close: relief turns to doubt. The gold curve and the two markers are 2D layers (post/timeline.py)."""
     P = harbour(False)
-    O = chars.Char('omar', loc=(0, 0, 0), facing=R(180 + 12))
+    O = chars.Char('omar', loc=(0, 0, 0), facing=R(14))
     O.arms_down(0.1)
     cam, tg = core.camera('cam', 70)
     base = {pb.name: pb.matrix_basis.copy() for pb in O.arm.pose.bones}
     hc, fwd, up, ec = O.head_frame(); side = fwd.cross(up).normalized()
     brows = next((o for o in O.meshes if 'brow' in o.name.lower()), None)
-    # a gold curve under the face, drawn left to right, with two markers
-    cu = bpy.data.curves.new('emo', 'CURVE'); cu.dimensions = '3D'; sp = cu.splines.new('POLY'); n = 90; sp.points.add(n - 1)
-    for i, p in enumerate(sp.points):
-        x = -0.36 + 0.72 * i / (n - 1); y = 0.03 * math.sin(i / (n - 1) * 5.2) + 0.025 * math.exp(-((i / (n - 1) - 0.72) / 0.08) ** 2)
-        p.co = (x, 0, y, 1)
-    cu.bevel_depth = 0.0028; cu.bevel_resolution = 2
-    curve = core.link(bpy.data.objects.new('emo', cu)); cu.materials.append(flat('emom', '#D9B46F')); core.NOLINE.append(curve)
     def anim(f):
         t = (f - FR[10]) / 25.0
         for nme, m in base.items(): O.arm.pose.bones[nme].matrix_basis = m.copy()
         bpy.context.view_layer.update()
         relief = 1 - ease((t - 1.0) / 0.8)
-        O.turn(O.B['head'], side, R(-4) * relief + R(7) * (1 - relief))
-        O.turn(O.B['neck'], up, R(6) * (1 - relief))
-        if brows: brows.delta_location = (0, 0, 0.004 * relief - 0.002 * (1 - relief))
-        cu.bevel_factor_end = ease((t - 0.2) / 2.2)
-    mk1 = text_plane('mk1', 'MK1', 0.17, (0, 0, 0), show='MK1S'); mk2 = text_plane('mk2', 'MK2', 0.17, (0, 0, 0), show='MK2S')
+        O.turn(O.B['head'], side, R(-5) * relief + R(8) * (1 - relief))
+        O.turn(O.B['neck'], up, R(7) * (1 - relief))
+        if brows: brows.delta_location = (0, 0, 0.004 * relief - 0.0015 * (1 - relief))
     def camf(f):
         t = (f - FR[10]) / 25.0; k = ease(t / 3.0)
-        pos = ec + fwd * (0.95 - 0.08 * k) + side * 0.08 + Vector((0, 0, 0.0))
-        look_cam(cam, tg, pos, ec + Vector((0, 0, -0.12)))
-        # the curve and markers ride in front of the camera, lower part of the frame
-        bpy.context.view_layer.update()
-        cm = cam.matrix_world; d = (ec - pos).length * 0.55
-        base_pt = cm @ Vector((-0.02, -0.085, -d * 0.62))
-        curve.matrix_world = Matrix.Translation(base_pt) @ cm.to_3x3().to_4x4() @ Matrix.Rotation(R(90), 4, 'X') @ Matrix.Diagonal((0.55, 0.55, 0.55, 1))
-        for mk, u, st, key in ((mk1, 0.30, 1.2, 'MK1S'), (mk2, 0.72, 1.8, 'MK2S')):
-            mk.matrix_world = Matrix.Translation(cm @ Vector((-0.02 - 0.198 + 0.396 * u, -0.042, -d * 0.62))) @ cm.to_3x3().to_4x4() @ Matrix.Diagonal((0.075, 0.075 * 170 / 620, 1, 1))
-            setval(key, eout((t - st) / 0.25))
-    return anim, camf, True
+        look_cam(cam, tg, ec + fwd * (1.75 - 0.15 * k) - side * 0.25 + Vector((0, 0, 0.02)), ec + Vector((0, 0, -0.1)) - side * 0.08)
+    return anim, camf, False
 
 def b11():
     void('#141B13')
@@ -511,7 +494,7 @@ def b11():
     for i in range(140):
         c = centres[i % 4]
         end = c + Vector((rnd.gauss(0, 0.32), rnd.gauss(0, 0.2), rnd.gauss(0, 0.26)))
-        start = Vector((rnd.uniform(-4, 4), rnd.uniform(-1, 2), rnd.uniform(-2.2, 2.6)))
+        start = Vector((rnd.uniform(-4, 4), rnd.uniform(0.0, 2.5), rnd.uniform(-2.2, 2.6)))   # always behind the cards
         b = ball('pt%d' % i, 0.035, start, gm, seg=12); core.NOLINE.append(b)
         pts.append((b, start, end, i % 4 == 2))
     q = text_plane('q', 'Q', 2.4, (0.0, -0.6, 1.95), show='QS', wipe='QW')
@@ -561,8 +544,9 @@ def b12():
         for i, (bx, tp, z) in enumerate(slabs):
             k = eout((t - 0.15 * i) / 0.25)
             setval('YS%d' % i, k * (1 - press))
-            zz = (z + 0.3 * (1 - k)) * (1 - press) + 0.05 * press
+            zz = z * (1 - press) + 0.05 * press
             bx.location.z = zz; tp.location.z = zz
+            bx.location.x = tp.location.x = -0.75 - 0.5 * (1 - k)
             bx.scale.z = max(0.02, 1 - press); bx.hide_render = k <= 0.001 or press >= 0.98
         s = 1 - ease((t - 2.4) / 0.25)
         line.hide_render = press < 0.6; line.scale.x = max(0.01, s)

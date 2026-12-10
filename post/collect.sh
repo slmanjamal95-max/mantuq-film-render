@@ -32,8 +32,10 @@ fs = sorted(glob.glob(os.path.join(d, 'f*.jpg')))
 for p in fs:
     f = int(os.path.basename(p)[1:5]); img = np.asarray(Image.open(p).convert('RGB')).astype(np.float32) / 255
     for name, a, dy in T.overlays(f):
+        name, _, xr = name.partition('@')
         o = np.asarray(Image.open(os.path.join(tex, 'o_%s.png' % name)).convert('RGBA')).astype(np.float32) / 255
         if dy: o = np.roll(o, dy, axis=0)
+        if xr: o[:, int(float(xr) * o.shape[1]):, 3] = 0
         k = o[..., 3:4] * a; img = img * (1 - k) + o[..., :3] * k
     Image.fromarray((img * 255 + 0.5).astype(np.uint8)).save(p.replace('.jpg', '_c.jpg'), quality=92)
 cs = sorted(glob.glob(os.path.join(d, 'f*_c.jpg')))
