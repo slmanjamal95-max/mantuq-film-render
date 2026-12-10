@@ -210,8 +210,8 @@ def b0():
     def anim(f): pass
     def camf(f):
         k = ease(f / 89.0)
-        d = 1.75 - 0.15 * k
-        look_cam(cam, tg, ec + fwd * d - side * 0.8 + Vector((0, 0, 0.08)), ec + Vector((0, 0, -0.16)) - side * 0.25)
+        d = 1.05 - 0.08 * k   # 45 degrees off her eye line, so the monitor never sits between camera and face
+        look_cam(cam, tg, ec + fwd * d - side * d + Vector((0, 0, 0.12)), ec + Vector((0, 0, -0.12)) + fwd * 0.2)
     return anim, camf, False
 
 def b1():
@@ -249,21 +249,22 @@ def b2():
     cam, tg = core.camera('cam', 38)
     rib = gold_ribbon('wave', 200, 2.6, 0.15, 0.011); rib.location = (0.35, 0, -0.2)
     rib2 = gold_ribbon('wave2', 200, 2.6, 0.15, 0.0115, '#F3F0E7'); rib2.location = (0.35, -0.002, -0.2)
-    tr = text_plane('tr', 'TRL', 2.6, (0.35, 0, 0.5), show='TRS', wipe='TRW', wipe_dir=-1)
+    tr = text_plane('tr', 'TRL', 2.6, (0.35, 0, 0.5), show='TRS')
+    trx = text_plane('trx', 'TRX', 2.6, (0.35, -0.004, 0.5), show='TRS', wipe='TRW', wipe_dir=-1)
     # busts: two real characters behind round plinths, small
     L = chars.Char('layla', loc=(-1.95, 0.35, -1.55), facing=R(12), scale=0.85)
     O = chars.Char('omar', loc=(-1.25, 0.45, -1.55), facing=R(-12), scale=0.85)
     for c in (L, O): c.arms_down(0.08)
-    cyl('plinth1', 0.27, 0.27, 1.0, (-1.95, 0.35, -0.75), '#2B3A2A'); cyl('plinth2', 0.27, 0.27, 1.0, (-1.25, 0.45, -0.75), '#2B3A2A')
-    s1 = text_plane('spk1', 'SPK1', 0.5, (-1.95, 0.06, -0.47), show='SP1')
-    s2 = text_plane('spk2', 'SPK2', 0.5, (-1.25, 0.16, -0.47), show='SP2')
+    cyl('plinth1', 0.27, 0.27, 1.0, (-1.95, 0.35, -1.0), '#2B3A2A'); cyl('plinth2', 0.27, 0.27, 1.0, (-1.25, 0.45, -1.0), '#2B3A2A')
+    s1 = text_plane('spk1', 'SPK1', 0.5, (-1.95, 0.06, -0.72), show='SP1')
+    s2 = text_plane('spk2', 'SPK2', 0.5, (-1.25, 0.16, -0.72), show='SP2')
     def anim(f):
         t = (f - FR[2]) / 25.0
         setval('TRS', ease(t / 0.3)); setval('TRW', min(1.05, 0.05 + 0.168 * math.floor(t / 0.3 + 1)))  # one word per 0.3 s
         rib.data.bevel_factor_start = 0.0; rib.data.bevel_factor_end = 1.0
         rib2.data.bevel_factor_end = ease((t - 1.6) / 1.2) * 0.5  # Omar's stretch recolours ivory from 7.6 s
         setval('SP1', eout((t - 1.8) / 0.3)); setval('SP2', eout((t - 2.4) / 0.3))
-        s1.location.z = -0.47 - 0.05 * (1 - eout((t - 1.8) / 0.3)); s2.location.z = -0.47 - 0.05 * (1 - eout((t - 2.4) / 0.3))
+        s1.location.z = -0.72 - 0.05 * (1 - eout((t - 1.8) / 0.3)); s2.location.z = -0.72 - 0.05 * (1 - eout((t - 2.4) / 0.3))
     def camf(f):
         t = (f - FR[2]) / 25.0; k = ease(t / 3.6)
         look_cam(cam, tg, Vector((-0.55, -4.9, 0.35)).lerp(Vector((-0.45, -4.5, 0.3)), k), Vector((-0.45, 0, 0.05)))
@@ -488,7 +489,7 @@ def b11():
     void('#141B13')
     cam, tg = core.camera('cam', 36)
     rnd = random.Random(7)
-    centres = [Vector((-1.6, 0.6, 0.9)), Vector((-0.2, 1.2, 0.3)), Vector((1.2, 0.4, 1.0)), Vector((0.4, 0.9, -0.4))]
+    centres = [Vector((-1.7, 0.6, 1.0)), Vector((-0.2, 1.2, 0.3)), Vector((1.7, 0.6, 1.45)), Vector((0.4, 0.9, -0.4))]
     gm = flat('ptg', '#D9B46F'); im = flat('pti', '#F3F0E7')
     pts = []
     for i in range(140):
